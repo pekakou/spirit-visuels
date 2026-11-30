@@ -283,10 +283,11 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Évaluation\n\nComment prouver qu'un projet ou un programme a réellement produit des effets ?\n\n⚠️ Sans point de départ, impossible de mesurer le chemin parcouru.\n✅ Avant le lancement : une évaluation solide se prépare en amont, avec des objectifs précis, des indicateurs définis et une situation de référence mesurée au départ.\n🔍 On peut alors comparer, à mi-parcours puis à la fin, ce qui a changé, et distinguer l'effet du projet de celui du contexte.\n⚠️ L'erreur courante : penser à l'évaluation une fois le projet terminé, quand les données de départ n'existent plus.\n\nPrévoyez l'évaluation dès la conception, avec une situation de référence, des indicateurs de résultats (et pas seulement d'activités) et des mesures régulières.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
-   }
+    "LI": "publie",
+    "CI": "publie",
+    "BJ": "publie"
+   },
+   "publie_le": "2026-11-30 14:12 UTC"
   }
  ]
 }
