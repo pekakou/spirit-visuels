@@ -303,10 +303,11 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Études\n\nFaut-il toujours lancer une enquête pour comprendre un marché ou un secteur ? Pas nécessairement.\n\n🔍 L'information existe : statistiques publiques, rapports, textes, bases de données… Une grande partie de ce que vous cherchez est déjà disponible.\n✅ Bien exploitée, la recherche documentaire dresse rapidement le paysage d'un secteur : sa taille, ses acteurs, ses règles et ses tendances.\n⚠️ L'erreur courante : engager une collecte sur le terrain pour obtenir ce qui est déjà disponible, ou au contraire se fier à une seule source.\n\nCommencez par la recherche documentaire, croisez toujours plusieurs sources, puis réservez l'enquête de terrain aux questions qui restent sans réponse.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
-   }
+    "LI": "publie",
+    "CI": "publie",
+    "BJ": "publie"
+   },
+   "publie_le": "2026-12-01 14:08 UTC"
   }
  ]
 }
