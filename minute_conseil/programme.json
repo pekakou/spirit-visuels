@@ -288,6 +288,25 @@
     "BJ": "publie"
    },
    "publie_le": "2026-11-30 14:12 UTC"
+  },
+  {
+   "date": "2026-12-01",
+   "jour": "mardi",
+   "theme": "Études",
+   "semaine": "S3",
+   "titre_facebook": "La Minute Conseil Études",
+   "video_facebook": "minute_conseil/videos/minute_conseil_s3_etudes_FB.mp4",
+   "video_linkedin": "minute_conseil/videos/minute_conseil_s3_etudes_LI.mp4",
+   "textes": {
+    "LI": "⏱️ LA MINUTE CONSEIL · Études\n\nFaut-il toujours lancer une enquête pour comprendre un marché ou un secteur ? Pas nécessairement.\n\n🔍 L'information existe : statistiques publiques, rapports, textes, bases de données… Une grande partie de ce que vous cherchez est déjà disponible.\n✅ Bien exploitée, la recherche documentaire dresse rapidement le paysage d'un secteur : sa taille, ses acteurs, ses règles et ses tendances.\n⚠️ L'erreur courante : engager une collecte sur le terrain pour obtenir ce qui est déjà disponible, ou au contraire se fier à une seule source.\n\nCommencez par la recherche documentaire, croisez toujours plusieurs sources, puis réservez l'enquête de terrain aux questions qui restent sans réponse.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\nParlons de vos enjeux :\n📞 Côte d'Ivoire : +225 01 41 47 82 82 · www.spirit-ci.com\n💬 WhatsApp : https://wa.me/2250141478282\n📞 Bénin : +229 01 66 66 89 90 · www.spirit-bj.com\n\n#LaMinuteConseil #Études #RechercheDocumentaire #ÉtudesDeMarché #Méthodologie #CôteDIvoire #Bénin",
+    "CI": "⏱️ LA MINUTE CONSEIL · Études\n\nFaut-il toujours lancer une enquête pour comprendre un marché ou un secteur ? Pas nécessairement.\n\n🔍 L'information existe : statistiques publiques, rapports, textes, bases de données… Une grande partie de ce que vous cherchez est déjà disponible.\n✅ Bien exploitée, la recherche documentaire dresse rapidement le paysage d'un secteur : sa taille, ses acteurs, ses règles et ses tendances.\n⚠️ L'erreur courante : engager une collecte sur le terrain pour obtenir ce qui est déjà disponible, ou au contraire se fier à une seule source.\n\nCommencez par la recherche documentaire, croisez toujours plusieurs sources, puis réservez l'enquête de terrain aux questions qui restent sans réponse.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +225 01 41 47 82 82\n💬 WhatsApp : https://wa.me/2250141478282\n🌐 www.spirit-ci.com",
+    "BJ": "⏱️ LA MINUTE CONSEIL · Études\n\nFaut-il toujours lancer une enquête pour comprendre un marché ou un secteur ? Pas nécessairement.\n\n🔍 L'information existe : statistiques publiques, rapports, textes, bases de données… Une grande partie de ce que vous cherchez est déjà disponible.\n✅ Bien exploitée, la recherche documentaire dresse rapidement le paysage d'un secteur : sa taille, ses acteurs, ses règles et ses tendances.\n⚠️ L'erreur courante : engager une collecte sur le terrain pour obtenir ce qui est déjà disponible, ou au contraire se fier à une seule source.\n\nCommencez par la recherche documentaire, croisez toujours plusieurs sources, puis réservez l'enquête de terrain aux questions qui restent sans réponse.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
+   },
+   "statut": {
+    "LI": "a_publier",
+    "CI": "a_publier",
+    "BJ": "a_publier"
+   }
   }
  ]
 }
