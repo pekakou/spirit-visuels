@@ -323,10 +323,11 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Technologie\n\nUne analyse ne vaut que ce que valent les données qui la nourrissent.\n\n⚠️ Dès la collecte : une partie des erreurs naît sur le terrain. Une saisie incohérente, un entretien trop court pour être crédible, un questionnaire rempli au mauvais endroit.\n✅ Le contrôle en temps réel : la technologie permet aujourd'hui de vérifier la qualité au fil de l'eau. Horodatage, géolocalisation, durée de chaque entretien, règles de cohérence entre les réponses. Une plateforme technologique peut ainsi signaler une anomalie au moment même où elle se produit.\n⚠️ L'erreur courante : découvrir les problèmes au moment de l'analyse, quand il est trop tard pour corriger.\n\nIntégrez les contrôles dans l'outil de collecte, et traitez chaque alerte avant la fin du terrain.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
-   }
+    "LI": "publie",
+    "CI": "publie",
+    "BJ": "publie"
+   },
+   "publie_le": "2026-12-03 14:07 UTC"
   }
  ]
 }
