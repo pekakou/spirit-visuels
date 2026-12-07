@@ -363,11 +363,14 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Évaluation\n\nVos services sont-ils bien notés un par un… mais votre client, lui, est-il satisfait du parcours complet ?\n\n⚠️ Le parcours : chaque équipe peut être performante sur son étape, et l'expérience globale rester décevante.\n🔍 Entre deux services : c'est souvent là que naissent les difficultés. Un dossier transmis sans suivi, une information répétée trois fois, une attente que personne ne prend en charge.\n⚠️ L'erreur courante : évaluer chaque point de contact isolément, sans suivre le client d'une étape à l'autre.\n\nCartographiez le parcours réel, du premier contact à la résolution. Évaluez particulièrement les moments de passage entre équipes, et désignez un responsable pour chacun d'eux. C'est souvent entre les services que se perd le client.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "publie",
+    "CI": "echec",
+    "BJ": "echec"
    },
-   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX"
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "erreur_CI": "Vidéo Facebook minute_conseil_s4_evaluation_FB.mp4 (9 699 578 octets) non récupérable : le kit vidéos 2 ne la sert pas au-delà de 4 Mo ; absente du dépôt, non publiée.",
+   "erreur_BJ": "Vidéo Facebook minute_conseil_s4_evaluation_FB.mp4 (9 699 578 octets) non récupérable : le kit vidéos 2 ne la sert pas au-delà de 4 Mo ; absente du dépôt, non publiée.",
+   "publie_le": "2026-12-07 14:08 UTC"
   }
  ]
 }
