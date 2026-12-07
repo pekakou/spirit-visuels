@@ -1,6 +1,6 @@
 {
  "semaine": "2026-12-07",
- "statut": "en_attente_validation",
+ "statut": "programme",
  "envoye_le": "2026-12-04T14:57:42+00:00",
  "note": "Nouvelle ligne éditoriale (27/11/2026) : 5 posts éditoriaux le matin à 7 h 58 (CI, BJ, LI) et 3 publicités le soir à 18 h 15 (CI_soir, BJ_soir, LI_soir). Aucun jour férié ni fête en Côte d'Ivoire et au Bénin du 7 au 13 décembre 2026. Aucune vidéo cette semaine. Mercredi soir : Panel SPIRIT pour la Côte d'Ivoire et LinkedIn, Panel CX pour le Bénin.",
  "posts": [
@@ -205,5 +205,7 @@
    "texte": "Une formation réussie se voit sur le terrain.\n\nUne formation ne se mesure pas au nombre d'heures dispensées, mais à ce qui change ensuite dans le travail des équipes.\n\nC'est pourquoi la Formation SPIRIT suit quatre temps :\n1. Diagnostiquer les besoins, pour savoir ce qui doit vraiment changer.\n2. Concevoir des programmes sur mesure, pour toutes vos équipes et dans tous les domaines.\n3. Suivre les acquis après la formation, pas seulement pendant.\n4. Vérifier les progrès là où ils doivent se voir : sur le terrain.\n\nNouvelle année, nouvelles ambitions pour vos équipes ?\n\nParlons de vos enjeux :\nCôte d'Ivoire : +225 01 41 47 82 82\nBénin : +229 01 66 66 89 90\nÉcrivez-nous sur WhatsApp : https://wa.me/2250141478282 (Côte d'Ivoire)\nwww.spirit-ci.com · www.spirit-bj.com\n\n#Formation #Compétences #Performance #CôteDIvoire #Bénin",
    "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-07/vendredi_soir_formation_LI.png"
   }
- ]
+ ],
+ "programme_le": "2026-12-07T07:04:35+00:00",
+ "programme_par": "regle_lundi_7h"
 }
