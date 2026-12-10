@@ -410,13 +410,14 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Technologie\n\nVos clients vous écrivent chaque jour : commentaires d'enquête, avis en ligne, réclamations, messages. Mais qui les lit vraiment ?\n\n⚠️ Ces verbatims sont souvent la source la plus riche… et la moins exploitée, faute de temps pour les analyser.\n✅ L'intelligence artificielle permet aujourd'hui de traiter des milliers de commentaires : identifier les thèmes récurrents, mesurer leur tonalité et repérer les signaux faibles.\n⚠️ L'erreur courante : ne retenir que les notes chiffrées, et laisser les commentaires dormir dans un fichier.\n\nCentralisez tous les retours écrits dans une même plateforme technologique, laissez l'outil les classer, et gardez toujours une validation humaine avant de décider.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
+    "LI": "publie",
     "CI": "echec",
     "BJ": "echec"
    },
    "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
    "erreur_CI": "Vidéo Facebook (9,9 Mo) impossible à récupérer depuis le kit vidéos 2 : au-delà de la limite de 4 Mo de l'outil de lecture ; non publiée",
-   "erreur_BJ": "Vidéo Facebook (9,9 Mo) impossible à récupérer depuis le kit vidéos 2 : au-delà de la limite de 4 Mo de l'outil de lecture ; non publiée"
+   "erreur_BJ": "Vidéo Facebook (9,9 Mo) impossible à récupérer depuis le kit vidéos 2 : au-delà de la limite de 4 Mo de l'outil de lecture ; non publiée",
+   "publie_le": "2026-12-10 14:07 UTC"
   }
  ]
 }
