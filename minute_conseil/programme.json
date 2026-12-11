@@ -436,10 +436,11 @@
    },
    "statut": {
     "LI": "non_prevu",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "CI": "publie",
+    "BJ": "publie"
    },
-   "note": "Ajoutée le 11/12 à 02 h avec l'accord de Paul-Emile : Facebook CI et BJ seulement (LinkedIn non demandé) ; vidéo 720x900, la version _FB n'ayant pas pu être transférée depuis le kit."
+   "note": "Ajoutée le 11/12 à 02 h avec l'accord de Paul-Emile : Facebook CI et BJ seulement (LinkedIn non demandé) ; vidéo 720x900, la version _FB n'ayant pas pu être transférée depuis le kit.",
+   "publie_le": "2026-12-11 14:06 UTC"
   }
  ]
 }
