@@ -421,6 +421,25 @@
    "erreur_BJ": "Vidéo Facebook (9,9 Mo) impossible à récupérer depuis le kit vidéos 2 : au-delà de la limite de 4 Mo de l'outil de lecture ; non publiée",
    "publie_le": "2026-12-10 14:07 UTC",
    "note_video_facebook": "Version 720x900 (identique à LinkedIn) : la version _FB (9-10 Mo) n'a pas pu être transférée depuis le kit ; accord de Paul-Emile le 11/12."
+  },
+  {
+   "date": "2026-12-11",
+   "jour": "vendredi",
+   "theme": "Stratégie",
+   "semaine": "S4",
+   "titre_facebook": "La Minute Conseil Stratégie",
+   "video_facebook": "minute_conseil/videos/minute_conseil_s4_strategie_LI.mp4",
+   "video_linkedin": "minute_conseil/videos/minute_conseil_s4_strategie_LI.mp4",
+   "textes": {
+    "CI": "⏱️ LA MINUTE CONSEIL · Stratégie\n\nOù ouvrir votre prochaine agence, votre prochain magasin, votre prochain point de contact ?\n\n⚠️ Trop souvent, la décision repose sur une opportunité immobilière ou sur la présence d'un concurrent.\n🔍 Une étude d'implantation analyse la zone de chalandise : la population, son pouvoir d'achat, les flux de passage, l'accessibilité et la concurrence déjà présente. Elle permet d'estimer le potentiel réel d'un site avant de s'engager.\n⚠️ L'erreur courante : comparer les sites sur leur coût, pas sur leur potentiel.\n\nÉvaluez plusieurs emplacements avec les mêmes critères, croisez données terrain et données statistiques, et décidez sur le potentiel plutôt que sur l'opportunité.\n\nRendez-vous lundi à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +225 01 41 47 82 82\n💬 WhatsApp : https://wa.me/2250141478282\n🌐 www.spirit-ci.com",
+    "BJ": "⏱️ LA MINUTE CONSEIL · Stratégie\n\nOù ouvrir votre prochaine agence, votre prochain magasin, votre prochain point de contact ?\n\n⚠️ Trop souvent, la décision repose sur une opportunité immobilière ou sur la présence d'un concurrent.\n🔍 Une étude d'implantation analyse la zone de chalandise : la population, son pouvoir d'achat, les flux de passage, l'accessibilité et la concurrence déjà présente. Elle permet d'estimer le potentiel réel d'un site avant de s'engager.\n⚠️ L'erreur courante : comparer les sites sur leur coût, pas sur leur potentiel.\n\nÉvaluez plusieurs emplacements avec les mêmes critères, croisez données terrain et données statistiques, et décidez sur le potentiel plutôt que sur l'opportunité.\n\nRendez-vous lundi à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
+   },
+   "statut": {
+    "LI": "non_prevu",
+    "CI": "a_publier",
+    "BJ": "a_publier"
+   },
+   "note": "Ajoutée le 11/12 à 02 h avec l'accord de Paul-Emile : Facebook CI et BJ seulement (LinkedIn non demandé) ; vidéo 720x900, la version _FB n'ayant pas pu être transférée depuis le kit."
   }
  ]
 }
