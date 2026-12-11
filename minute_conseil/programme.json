@@ -355,7 +355,7 @@
    "theme": "Évaluation",
    "semaine": "S4",
    "titre_facebook": "La Minute Conseil Évaluation",
-   "video_facebook": "minute_conseil/videos/minute_conseil_s4_evaluation_FB.mp4",
+   "video_facebook": "minute_conseil/videos/minute_conseil_s4_evaluation_LI.mp4",
    "video_linkedin": "minute_conseil/videos/minute_conseil_s4_evaluation_LI.mp4",
    "textes": {
     "LI": "⏱️ LA MINUTE CONSEIL · Évaluation\n\nVos services sont-ils bien notés un par un… mais votre client, lui, est-il satisfait du parcours complet ?\n\n⚠️ Le parcours : chaque équipe peut être performante sur son étape, et l'expérience globale rester décevante.\n🔍 Entre deux services : c'est souvent là que naissent les difficultés. Un dossier transmis sans suivi, une information répétée trois fois, une attente que personne ne prend en charge.\n⚠️ L'erreur courante : évaluer chaque point de contact isolément, sans suivre le client d'une étape à l'autre.\n\nCartographiez le parcours réel, du premier contact à la résolution. Évaluez particulièrement les moments de passage entre équipes, et désignez un responsable pour chacun d'eux. C'est souvent entre les services que se perd le client.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\nParlons de vos enjeux :\n📞 Côte d'Ivoire : +225 01 41 47 82 82 · www.spirit-ci.com\n💬 WhatsApp : https://wa.me/2250141478282\n📞 Bénin : +229 01 66 66 89 90 · www.spirit-bj.com\n\n#LaMinuteConseil #Évaluation #ParcoursClient #ExpérienceClient #QualitéDeService #CôteDIvoire #Bénin",
@@ -370,7 +370,8 @@
    "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
    "erreur_CI": "Vidéo Facebook minute_conseil_s4_evaluation_FB.mp4 (9 699 578 octets) non récupérable : le kit vidéos 2 ne la sert pas au-delà de 4 Mo ; absente du dépôt, non publiée.",
    "erreur_BJ": "Vidéo Facebook minute_conseil_s4_evaluation_FB.mp4 (9 699 578 octets) non récupérable : le kit vidéos 2 ne la sert pas au-delà de 4 Mo ; absente du dépôt, non publiée.",
-   "publie_le": "2026-12-07 14:08 UTC"
+   "publie_le": "2026-12-07 14:08 UTC",
+   "note_video_facebook": "Version 720x900 (identique à LinkedIn) : la version _FB (9-10 Mo) n'a pas pu être transférée depuis le kit ; accord de Paul-Emile le 11/12."
   },
   {
    "date": "2026-12-08",
@@ -378,7 +379,7 @@
    "theme": "Études",
    "semaine": "S4",
    "titre_facebook": "La Minute Conseil Études",
-   "video_facebook": "minute_conseil/videos/minute_conseil_s4_etudes_FB.mp4",
+   "video_facebook": "minute_conseil/videos/minute_conseil_s4_etudes_LI.mp4",
    "video_linkedin": "minute_conseil/videos/minute_conseil_s4_etudes_LI.mp4",
    "textes": {
     "LI": "⏱️ LA MINUTE CONSEIL · Études\n\nVos études vous disent combien… mais vous disent-elles pourquoi ?\n\n🔍 Le quantitatif : une enquête quantitative mesure l'ampleur d'un phénomène (combien de clients, quelle proportion, quelle évolution). Mais elle explique rarement les motivations, les freins ou les attentes implicites.\n✅ Le qualitatif : c'est le rôle de l'étude qualitative, avec des entretiens individuels, des groupes de discussion, de l'observation. Elle fait émerger ce que l'on n'avait pas prévu de demander.\n⚠️ L'erreur courante : construire un questionnaire sur des hypothèses jamais vérifiées, et passer à côté de l'essentiel.\n\nCommencez par une phase qualitative pour comprendre et formuler les bonnes questions, puis quantifiez pour mesurer et décider.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\nParlons de vos enjeux :\n📞 Côte d'Ivoire : +225 01 41 47 82 82 · www.spirit-ci.com\n💬 WhatsApp : https://wa.me/2250141478282\n📞 Bénin : +229 01 66 66 89 90 · www.spirit-bj.com\n\n#LaMinuteConseil #Études #ÉtudeQualitative #ÉtudesDeMarché #Méthodologie #CôteDIvoire #Bénin",
@@ -394,7 +395,8 @@
    "erreur_LI": "Make scenarios_run : 'Service Unavailable' puis executions_list 'Bad Gateway' ; issue inconnue (publication possiblement passee), non relancee",
    "erreur_CI": "Video Facebook minute_conseil/videos/minute_conseil_s4_etudes_FB.mp4 (9,67 Mo) non recuperable depuis le kit (lecture limitee a 4 Mo) ; absente du depot",
    "erreur_BJ": "Video Facebook minute_conseil/videos/minute_conseil_s4_etudes_FB.mp4 (9,67 Mo) non recuperable depuis le kit (lecture limitee a 4 Mo) ; absente du depot",
-   "tentative_le": "2026-12-08 14:10 UTC"
+   "tentative_le": "2026-12-08 14:10 UTC",
+   "note_video_facebook": "Version 720x900 (identique à LinkedIn) : la version _FB (9-10 Mo) n'a pas pu être transférée depuis le kit ; accord de Paul-Emile le 11/12."
   },
   {
    "date": "2026-12-10",
@@ -402,7 +404,7 @@
    "theme": "Technologie",
    "semaine": "S4",
    "titre_facebook": "La Minute Conseil Technologie",
-   "video_facebook": "minute_conseil/videos/minute_conseil_s4_technologie_FB.mp4",
+   "video_facebook": "minute_conseil/videos/minute_conseil_s4_technologie_LI.mp4",
    "video_linkedin": "minute_conseil/videos/minute_conseil_s4_technologie_LI.mp4",
    "textes": {
     "LI": "⏱️ LA MINUTE CONSEIL · Technologie\n\nVos clients vous écrivent chaque jour : commentaires d'enquête, avis en ligne, réclamations, messages. Mais qui les lit vraiment ?\n\n⚠️ Ces verbatims sont souvent la source la plus riche… et la moins exploitée, faute de temps pour les analyser.\n✅ L'intelligence artificielle permet aujourd'hui de traiter des milliers de commentaires : identifier les thèmes récurrents, mesurer leur tonalité et repérer les signaux faibles.\n⚠️ L'erreur courante : ne retenir que les notes chiffrées, et laisser les commentaires dormir dans un fichier.\n\nCentralisez tous les retours écrits dans une même plateforme technologique, laissez l'outil les classer, et gardez toujours une validation humaine avant de décider.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\nParlons de vos enjeux :\n📞 Côte d'Ivoire : +225 01 41 47 82 82 · www.spirit-ci.com\n💬 WhatsApp : https://wa.me/2250141478282\n📞 Bénin : +229 01 66 66 89 90 · www.spirit-bj.com\n\n#LaMinuteConseil #Technologie #IntelligenceArtificielle #VoixDuClient #ExpérienceClient #CôteDIvoire #Bénin",
@@ -417,7 +419,8 @@
    "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
    "erreur_CI": "Vidéo Facebook (9,9 Mo) impossible à récupérer depuis le kit vidéos 2 : au-delà de la limite de 4 Mo de l'outil de lecture ; non publiée",
    "erreur_BJ": "Vidéo Facebook (9,9 Mo) impossible à récupérer depuis le kit vidéos 2 : au-delà de la limite de 4 Mo de l'outil de lecture ; non publiée",
-   "publie_le": "2026-12-10 14:07 UTC"
+   "publie_le": "2026-12-10 14:07 UTC",
+   "note_video_facebook": "Version 720x900 (identique à LinkedIn) : la version _FB (9-10 Mo) n'a pas pu être transférée depuis le kit ; accord de Paul-Emile le 11/12."
   }
  ]
 }
