@@ -14,9 +14,10 @@
  },
  "dates": {
   "2026-12-14": {
-   "LI": "a_publier",
-   "CI": "a_publier",
-   "BJ": "a_publier"
+   "LI": "publie",
+   "CI": "publie",
+   "BJ": "publie",
+   "publie_le": "2026-12-14 18:17"
   },
   "2026-12-21": {
    "LI": "a_publier",
