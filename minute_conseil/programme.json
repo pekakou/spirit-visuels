@@ -458,11 +458,14 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Évaluation\n\nVotre grille d'évaluation mesure-t-elle des faits… ou des impressions ?\n\n⚠️ Les impressions : un critère comme « l'accueil est chaleureux » dépend de celui qui observe. Deux évaluateurs, deux notes différentes, pour la même situation.\n✅ Un bon critère est observable et vérifiable : le client est-il salué ? Le collaborateur se présente-t-il ? Une solution est-elle proposée avant la fin de l'échange ?\n⚠️ L'erreur courante : accorder le même poids à tous les critères, alors qu'ils n'ont pas le même effet sur le client.\n\nFormulez chaque critère comme un comportement observable, pondérez-les selon leur impact sur l'expérience, et testez la grille avant de la déployer. Une grille fiable, c'est un diagnostic incontestable.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "publie",
+    "CI": "echec",
+    "BJ": "echec"
    },
-   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX"
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "erreur_CI": "Vidéo Facebook absente du dépôt et illisible depuis le kit (9,9 Mo > limite 4 Mo de l'outil) : non publié",
+   "erreur_BJ": "Vidéo Facebook absente du dépôt et illisible depuis le kit (9,9 Mo > limite 4 Mo de l'outil) : non publié",
+   "publie_le": "2026-12-14 14:06 UTC"
   }
  ]
 }
