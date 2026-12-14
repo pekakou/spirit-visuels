@@ -459,13 +459,12 @@
    },
    "statut": {
     "LI": "publie",
-    "CI": "echec",
-    "BJ": "echec"
+    "CI": "publie",
+    "BJ": "publie"
    },
    "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
-   "erreur_CI": "Vidéo Facebook absente du dépôt et illisible depuis le kit (9,9 Mo > limite 4 Mo de l'outil) : non publié",
-   "erreur_BJ": "Vidéo Facebook absente du dépôt et illisible depuis le kit (9,9 Mo > limite 4 Mo de l'outil) : non publié",
-   "publie_le": "2026-12-14 14:06 UTC"
+   "publie_le": "2026-12-14 14:06 UTC",
+   "publie_fb_le": "2026-12-14 20:15 UTC (version LinkedIn 3,5 Mo, rattrapage à la demande de Paul-Emile)"
   }
  ]
 }
