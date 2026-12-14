@@ -1,0 +1,42 @@
+{
+ "note": "Film publicitaire SPIRIT de 63 s, publié les lundis à 18 h 15 (heure d'Abidjan) du 14/12/2026 au 11/01/2027 (décision de Paul-Emile du 14/12/2026). Les vidéos Facebook font moins de 20 Mo (jsDelivr), celle de LinkedIn moins de 4 Mo.",
+ "heure": "18:15",
+ "titre_facebook": "SPIRIT, votre partenaire de confiance",
+ "video_facebook": {
+  "CI": "film/videos/film_CI.mp4",
+  "BJ": "film/videos/film_BJ.mp4"
+ },
+ "video_linkedin": "film/videos/film_LI.mp4",
+ "textes": {
+  "CI": "🎬 SPIRIT. Votre partenaire de confiance.\n\nDans un monde où tout s'accélère, une seule chose compte : voir juste.\n\nEn 63 secondes, découvrez ce que SPIRIT apporte aux organisations exigeantes : l'évaluation, les études, la formation, le conseil et la technologie.\n\nComprendre aujourd'hui. Décider avec confiance.\n\n👉 Parlons de vos enjeux :\n📞 +225 01 41 47 82 82\n💬 WhatsApp : https://wa.me/2250141478282\n🌐 https://www.spirit-ci.com?utm_source=facebook&utm_medium=social&utm_campaign=film_lundi",
+  "BJ": "🎬 SPIRIT Bénin. Votre partenaire de confiance.\n\nDans un monde où tout s'accélère, une seule chose compte : voir juste.\n\nEn 63 secondes, découvrez ce que SPIRIT Bénin apporte aux organisations exigeantes : l'évaluation, les études, la formation, le conseil et la technologie.\n\nComprendre aujourd'hui. Décider avec confiance.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 https://www.spirit-bj.com?utm_source=facebook&utm_medium=social&utm_campaign=film_lundi",
+  "LI": "SPIRIT. Votre partenaire de confiance.\n\nDans un monde où tout s'accélère, une seule chose compte : voir juste.\n\nEn 63 secondes, découvrez ce que SPIRIT apporte aux organisations exigeantes : l'évaluation, les études, la formation, le conseil et la technologie.\n\nComprendre aujourd'hui. Décider avec confiance.\n\nParlons de vos enjeux :\nCôte d'Ivoire : +225 01 41 47 82 82\nBénin : +229 01 66 66 89 90\nÉcrivez-nous sur WhatsApp : https://wa.me/2250141478282 (Côte d'Ivoire)\nCôte d'Ivoire : https://www.spirit-ci.com?utm_source=linkedin&utm_medium=social&utm_campaign=film_lundi\nBénin : https://www.spirit-bj.com?utm_source=linkedin&utm_medium=social&utm_campaign=film_lundi\n\n#SPIRIT #ExpérienceClient #Évaluation #CôteDIvoire #Bénin"
+ },
+ "dates": {
+  "2026-12-14": {
+   "LI": "a_publier",
+   "CI": "a_publier",
+   "BJ": "a_publier"
+  },
+  "2026-12-21": {
+   "LI": "a_publier",
+   "CI": "a_publier",
+   "BJ": "a_publier"
+  },
+  "2026-12-28": {
+   "LI": "a_publier",
+   "CI": "a_publier",
+   "BJ": "a_publier"
+  },
+  "2027-01-04": {
+   "LI": "a_publier",
+   "CI": "a_publier",
+   "BJ": "a_publier"
+  },
+  "2027-01-11": {
+   "LI": "a_publier",
+   "CI": "a_publier",
+   "BJ": "a_publier"
+  }
+ }
+}
