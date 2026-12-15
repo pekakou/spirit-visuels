@@ -480,11 +480,14 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Études\n\nQuelle est la taille réelle du marché que vous visez ? La question paraît simple, mais les estimations varient souvent du simple au double.\n\n🔍 Deux approches se complètent. La première part du global : population, part concernée, fréquence d'achat, prix moyen. La seconde part du terrain : nombre de points de vente, volumes observés, déclarations des acteurs.\n⚠️ L'erreur courante : retenir un seul calcul, souvent le plus optimiste, sans le confronter à la réalité.\n\nMenez les deux approches en parallèle, expliquez les écarts entre elles, et présentez une fourchette plutôt qu'un chiffre unique. Une estimation honnête vaut mieux qu'un chiffre flatteur.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "publie",
+    "CI": "echec",
+    "BJ": "echec"
    },
-   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX"
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "erreur_CI": "Vidéo Facebook (9 328 573 octets) impossible à récupérer depuis le kit vidéos 2 : limite de 4 Mo de l'outil de lecture d'artifact ; non publiée",
+   "erreur_BJ": "Vidéo Facebook (9 328 573 octets) impossible à récupérer depuis le kit vidéos 2 : limite de 4 Mo de l'outil de lecture d'artifact ; non publiée",
+   "publie_le": "2026-12-15 14:06 UTC"
   }
  ]
 }
