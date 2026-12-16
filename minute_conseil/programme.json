@@ -503,11 +503,14 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Formation\n\nVos résultats baissent… faut-il pour autant former vos équipes ? Pas toujours.\n\n🔍 Les vraies causes : un écart de performance peut venir d'un manque de compétences, mais aussi d'objectifs flous, d'outils inadaptés, d'une organisation qui freine ou d'une motivation en berne. Dans ces cas, la meilleure formation du monde ne changera rien.\n⚠️ L'erreur courante : répondre par une formation à chaque difficulté, sans en avoir identifié la cause.\n\nAvant toute formation, posez un diagnostic. Les collaborateurs savent-ils faire ? Ont-ils les moyens de le faire ? Ont-ils une raison de le faire ? La formation ne règle que la première question.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "echec",
+    "CI": "echec",
+    "BJ": "echec"
    },
-   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX"
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "erreur_LI": "Make scenario_run refusé : le connecteur requiert des permissions supplémentaires (à reconnecter). Rien n'a été publié.",
+   "erreur_CI": "Vidéo Facebook (9 056 972 octets) impossible à récupérer depuis le kit vidéos 2 : limite de 4 Mo de l'outil de lecture d'artifact ; non publiée",
+   "erreur_BJ": "Vidéo Facebook (9 056 972 octets) impossible à récupérer depuis le kit vidéos 2 : limite de 4 Mo de l'outil de lecture d'artifact ; non publiée"
   }
  ]
 }
