@@ -175,7 +175,8 @@
   "date": "2026-12-17",
   "texte": "La parole à… un métier : le chargé d'études.\n\nOn ne le voit pas sur le terrain, mais rien ne se fait sans lui.\n\nAvant l'étude, il traduit la question d'une direction en questionnaire et en échantillon : qui interroger, combien, comment.\nPendant, il suit la collecte et contrôle les données au fil de l'eau.\nAprès, il fait parler les chiffres, sans leur faire dire ce qu'ils ne disent pas, et les transforme en recommandations qu'un comité de direction peut trancher.\n\nSes qualités : la rigueur, la curiosité et le sens de la nuance.\n\nC'est le métier qui relie la question de départ à la décision finale.\n\nPour aller plus loin :\nCôte d’Ivoire : https://www.spirit-ci.com/publications/le-charge-d-etudes-en-cote-d-ivoire-le-metier-qui-relie-la-question-de-depart-a-ci?utm_source=linkedin\nBénin : https://www.spirit-bj.com/publications/le-charge-d-etudes-maillon-entre-la-question-d-une-direction-et-la-decision-port-bj?utm_source=linkedin\n\n#Études #Métiers #Data #CôteDIvoire #Bénin",
   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-14/serveur/jeudi_LI.png",
-  "statut": "a_publier"
+  "statut": "echec",
+  "erreur": "Appel Make refusé avant exécution : « This connector requires additional permissions. The user needs to reconnect it from connector settings with the appropriate access. » (connecteur Make à reconnecter, aucun run créé)"
  },
  {
   "date": "2026-12-18",
