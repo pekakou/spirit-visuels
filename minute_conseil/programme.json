@@ -526,13 +526,14 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Technologie\n\nVos outils collectent chaque jour des données clients : noms, numéros, avis, historiques. Mais savez-vous qui y a accès ?\n\n⚠️ Le risque : une base mal protégée expose l'entreprise à des fuites, à des sanctions, et surtout à une perte de confiance.\n✅ Les garde-fous : la technologie offre pourtant des protections simples. Des accès selon le profil de chacun, des données chiffrées, une traçabilité des consultations et des sauvegardes régulières.\n⚠️ L'erreur courante : partager des fichiers clients par messagerie ou sur des clés USB, sans aucun contrôle.\n\nCentralisez les données dans une plateforme technologique sécurisée, limitez les accès au strict nécessaire, et ne collectez que ce qui est réellement utile.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
+    "LI": "echec",
     "CI": "echec",
     "BJ": "echec"
    },
    "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
    "erreur_CI": "Vidéo Facebook (9,96 Mo) non récupérable depuis le kit : lecture limitée à 4 Mo par l'outil Artifact",
-   "erreur_BJ": "Vidéo Facebook (9,96 Mo) non récupérable depuis le kit : lecture limitée à 4 Mo par l'outil Artifact"
+   "erreur_BJ": "Vidéo Facebook (9,96 Mo) non récupérable depuis le kit : lecture limitée à 4 Mo par l'outil Artifact",
+   "erreur_LI": "Make scenario_run refusé : le connecteur Make demande des permissions supplémentaires (reconnexion nécessaire)"
   }
  ]
 }
