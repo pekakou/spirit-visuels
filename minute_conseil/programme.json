@@ -511,6 +511,28 @@
    "erreur_LI": "Make scenario_run refusé : le connecteur requiert des permissions supplémentaires (à reconnecter). Rien n'a été publié.",
    "erreur_CI": "Vidéo Facebook (9 056 972 octets) impossible à récupérer depuis le kit vidéos 2 : limite de 4 Mo de l'outil de lecture d'artifact ; non publiée",
    "erreur_BJ": "Vidéo Facebook (9 056 972 octets) impossible à récupérer depuis le kit vidéos 2 : limite de 4 Mo de l'outil de lecture d'artifact ; non publiée"
+  },
+  {
+   "date": "2026-12-17",
+   "jour": "jeudi",
+   "theme": "Technologie",
+   "semaine": "S5",
+   "titre_facebook": "La Minute Conseil Technologie",
+   "video_facebook": "minute_conseil/videos/minute_conseil_s5_technologie_FB.mp4",
+   "video_linkedin": "minute_conseil/videos/minute_conseil_s5_technologie_LI.mp4",
+   "textes": {
+    "LI": "⏱️ LA MINUTE CONSEIL · Technologie\n\nVos outils collectent chaque jour des données clients : noms, numéros, avis, historiques. Mais savez-vous qui y a accès ?\n\n⚠️ Le risque : une base mal protégée expose l'entreprise à des fuites, à des sanctions, et surtout à une perte de confiance.\n✅ Les garde-fous : la technologie offre pourtant des protections simples. Des accès selon le profil de chacun, des données chiffrées, une traçabilité des consultations et des sauvegardes régulières.\n⚠️ L'erreur courante : partager des fichiers clients par messagerie ou sur des clés USB, sans aucun contrôle.\n\nCentralisez les données dans une plateforme technologique sécurisée, limitez les accès au strict nécessaire, et ne collectez que ce qui est réellement utile.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\nParlons de vos enjeux :\n📞 Côte d'Ivoire : +225 01 41 47 82 82 · www.spirit-ci.com\n💬 WhatsApp : https://wa.me/2250141478282\n📞 Bénin : +229 01 66 66 89 90 · www.spirit-bj.com\n\n#LaMinuteConseil #Technologie #ProtectionDesDonnées #Sécurité #Confiance #CôteDIvoire #Bénin",
+    "CI": "⏱️ LA MINUTE CONSEIL · Technologie\n\nVos outils collectent chaque jour des données clients : noms, numéros, avis, historiques. Mais savez-vous qui y a accès ?\n\n⚠️ Le risque : une base mal protégée expose l'entreprise à des fuites, à des sanctions, et surtout à une perte de confiance.\n✅ Les garde-fous : la technologie offre pourtant des protections simples. Des accès selon le profil de chacun, des données chiffrées, une traçabilité des consultations et des sauvegardes régulières.\n⚠️ L'erreur courante : partager des fichiers clients par messagerie ou sur des clés USB, sans aucun contrôle.\n\nCentralisez les données dans une plateforme technologique sécurisée, limitez les accès au strict nécessaire, et ne collectez que ce qui est réellement utile.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +225 01 41 47 82 82\n💬 WhatsApp : https://wa.me/2250141478282\n🌐 www.spirit-ci.com",
+    "BJ": "⏱️ LA MINUTE CONSEIL · Technologie\n\nVos outils collectent chaque jour des données clients : noms, numéros, avis, historiques. Mais savez-vous qui y a accès ?\n\n⚠️ Le risque : une base mal protégée expose l'entreprise à des fuites, à des sanctions, et surtout à une perte de confiance.\n✅ Les garde-fous : la technologie offre pourtant des protections simples. Des accès selon le profil de chacun, des données chiffrées, une traçabilité des consultations et des sauvegardes régulières.\n⚠️ L'erreur courante : partager des fichiers clients par messagerie ou sur des clés USB, sans aucun contrôle.\n\nCentralisez les données dans une plateforme technologique sécurisée, limitez les accès au strict nécessaire, et ne collectez que ce qui est réellement utile.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
+   },
+   "statut": {
+    "LI": "a_publier",
+    "CI": "echec",
+    "BJ": "echec"
+   },
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "erreur_CI": "Vidéo Facebook (9,96 Mo) non récupérable depuis le kit : lecture limitée à 4 Mo par l'outil Artifact",
+   "erreur_BJ": "Vidéo Facebook (9,96 Mo) non récupérable depuis le kit : lecture limitée à 4 Mo par l'outil Artifact"
   }
  ]
 }
