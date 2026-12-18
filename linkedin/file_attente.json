@@ -182,7 +182,8 @@
   "date": "2026-12-18",
   "texte": "Le regard SPIRIT.\n\nCommencez par la décision, pas par le questionnaire.\n\nTrop d'études commencent par une liste de questions. Elles produisent beaucoup de résultats, et peu de décisions.\n\nNotre conviction : une étude utile commence par une phrase simple. « À la fin, nous devrons décider de… » Ouvrir ou non un point de contact. Revoir une offre. Choisir entre deux campagnes. Former une équipe en priorité.\n\nTout découle de cette phrase : qui interroger, quoi mesurer, avec quelle précision, et sous quelle forme restituer.\n\nUne question à poser avant toute étude en 2027 : quelle décision doit-elle éclairer, et qui la prendra ?\n\nPour aller plus loin :\nCôte d’Ivoire : https://www.spirit-ci.com/publications/etudes-en-cote-d-ivoire-partir-de-la-decision-a-prendre-et-non-du-questionnaire-ci?utm_source=linkedin\nBénin : https://www.spirit-bj.com/publications/etudes-au-benin-commencer-par-la-decision-a-eclairer-pas-par-le-questionnaire-bj?utm_source=linkedin\n\n#Études #Décision #Stratégie #CôteDIvoire #Bénin",
   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-14/serveur/vendredi_LI.png",
-  "statut": "a_publier"
+  "statut": "echec",
+  "erreur": "Connecteur Make refusé avant tout run (\"This connector requires additional permissions. The user needs to reconnect it from connector settings\") ; aucune exécution du scénario 7923864 le 2026-12-18 ; post non publié."
  },
  {
   "date": "2026-12-14",
