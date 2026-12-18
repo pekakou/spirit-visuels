@@ -167,7 +167,8 @@
   "texte": "Bientôt les fêtes. Offrez-vous la performance.\n\nUne plateforme pour piloter les résultats de vos études : tableaux de bord et cartographie du réseau ; client mystère, satisfaction et Panel CX au même endroit ; plans d'action suivis jusqu'au point de contact ; le tout sur ordinateur, tablette et mobile, aux couleurs de l'organisation.\n\nComprendre. Décider. Progresser.\n\nDécouvrez SPIRITMetrics en vidéo :\nCôte d'Ivoire : https://www.spirit-ci.com/demo?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_dec2026\nBénin : https://www.spirit-bj.com/demo?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_dec2026\n\nRéservez votre démo :\nCôte d'Ivoire : +225 01 41 47 82 82\nBénin : +229 01 66 66 89 90\nÉcrivez-nous sur WhatsApp : https://wa.me/2250141478282 (Côte d'Ivoire)\n\nOffre Bronze incluse pour toute étude confiée à SPIRIT.\n\nImages à titre d'illustration : données fictives.\n\n#SPIRITMetrics #Pilotage #ExpérienceClient #CôteDIvoire #Bénin",
   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-14/serveur/soir/vendredi_LI.png",
   "creneau": "soir",
-  "statut": "soir_a_publier"
+  "statut": "echec",
+  "erreur": "Connecteur Make refusé avant tout run (\"This connector requires additional permissions. The user needs to reconnect it from connector settings\") ; aucune exécution du scénario 7923864 ; publicité du soir non publiée."
  },
  {
   "date": "2026-12-21",
