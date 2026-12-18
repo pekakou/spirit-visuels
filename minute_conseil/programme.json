@@ -549,11 +549,14 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Stratégie\n\nComment fixez-vous vos prix ? Le plus souvent, à partir des coûts ou en s'alignant sur la concurrence.\n\n🔍 Le client, lui, ne raisonne ni en coûts ni en comparaison : il raisonne en valeur perçue.\n✅ Une étude de prix mesure ce que les clients sont prêts à accepter : le seuil à partir duquel une offre paraît trop chère, et celui en dessous duquel elle inspire la méfiance.\n⚠️ L'erreur courante : baisser les prix pour gagner des parts de marché, et détruire sa marge sans fidéliser.\n\nIdentifiez ce que vos clients valorisent vraiment, testez plusieurs niveaux de prix avant de décider, et défendez votre prix par la valeur.\n\nRendez-vous lundi à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "echec",
+    "CI": "echec",
+    "BJ": "echec"
    },
-   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX"
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "erreur_LI": "Make scenario_run refusé : le connecteur Make requiert des permissions supplémentaires (reconnexion nécessaire)",
+   "erreur_CI": "Make scenario_run refusé : le connecteur Make requiert des permissions supplémentaires (reconnexion nécessaire)",
+   "erreur_BJ": "Make scenario_run refusé : le connecteur Make requiert des permissions supplémentaires (reconnexion nécessaire)"
   }
  ]
 }
