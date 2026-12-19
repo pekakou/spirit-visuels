@@ -1,0 +1,123 @@
+/* Tests de parcours (Playwright). Usage : node tests/parcours.test.js [URL]
+   URL par défaut : http://127.0.0.1:8123/ (servir le dossier cadeaux/ avec un serveur statique). */
+const { chromium } = require("playwright");
+const assert = require("assert");
+const BASE = process.argv[2] || "http://127.0.0.1:8123/";
+const SHOTS = process.env.SHOTS_DIR || "";
+
+const results = [];
+async function t(name, fn) {
+  try { await fn(); results.push(["OK", name]); }
+  catch (e) { results.push(["ÉCHEC", name + " : " + e.message.split("\n")[0]]); }
+}
+const num = (s) => parseInt(s.replace(/\D/g, ""), 10);
+
+(async () => {
+  const browser = await chromium.launch();
+  const errors = [];
+  for (const [label, viewport] of [["mobile", { width: 390, height: 844 }], ["ordinateur", { width: 1280, height: 900 }]]) {
+    const ctx = await browser.newContext({ viewport });
+    const page = await ctx.newPage();
+    page.setDefaultTimeout(5000);
+    page.on("pageerror", (e) => errors.push(label + " : " + e.message));
+    page.on("console", (m) => { if (m.type() === "error" && !/fonts\.(googleapis|gstatic)/.test(m.text()) && !/ERR_(NAME|CONNECTION|TUNNEL|PROXY)|Failed to load resource/.test(m.text())) errors.push(label + " : " + m.text()); });
+    const shot = async (n) => { if (SHOTS) await page.screenshot({ path: `${SHOTS}/${label}-${n}.png`, fullPage: true }); };
+
+    await t(`[${label}] accès protégé : le catalogue renvoie vers la connexion`, async () => {
+      await page.goto(BASE + "#/catalogue");
+      await page.waitForSelector("text=Votre cadeau.");
+      assert(page.url().endsWith("#/login"));
+    });
+    await t(`[${label}] connexion : refus d'un numéro invalide`, async () => {
+      await page.fill("#tel", "07 12");
+      await page.click("button[type=submit]");
+      await page.waitForSelector("text=Saisissez un numéro à 10 chiffres.");
+    });
+    await t(`[${label}] connexion valide puis catalogue avec 1 200 points`, async () => {
+      await page.fill("#tel", "07 12 34 56 78");
+      await page.fill("#code", "482 913");
+      await shot("1-connexion");
+      await page.click("button[type=submit]");
+      await page.waitForSelector("[data-testid=solde]");
+      assert.strictEqual(num(await page.textContent("[data-testid=solde]")), 1200);
+      await shot("2-catalogue");
+    });
+    await t(`[${label}] prochain cadeau : encore 200 points (casque audio, 1 400)`, async () => {
+      await page.waitForSelector("text=Encore 200 points");
+    });
+    await t(`[${label}] filtre par catégorie`, async () => {
+      await page.click("role=tab[name='Bons d\\'achat']");
+      assert.strictEqual(await page.locator("a.gift").count(), 1);
+      await page.click("role=tab[name='Tout']");
+      assert.strictEqual(await page.locator("a.gift").count(), 11);
+    });
+    await t(`[${label}] article trop cher : commande bloquée`, async () => {
+      await page.goto(BASE + "#/article/tab");
+      assert(await page.locator("button.btn").isDisabled());
+    });
+    await t(`[${label}] commande de l'enceinte : validation exigée puis débit de 900 points`, async () => {
+      await page.goto(BASE + "#/article/spk");
+      await shot("3-article");
+      await page.click("button.btn");
+      await page.waitForSelector("text=Indiquez l'adresse de livraison.");
+      await page.fill("#adr", "Cocody, rue des Jardins");
+      await page.fill("#ctc", "07 00 00 00 00");
+      await page.click("button.btn");
+      await page.waitForSelector("text=validée");
+      await page.waitForSelector("text=COMMANDE N° 00129");
+      assert(await page.textContent(".phone-body").then((s) => s.includes("300")));
+      await shot("4-confirmation");
+    });
+    await t(`[${label}] solde du catalogue = 300 après commande`, async () => {
+      await page.goto(BASE + "#/catalogue");
+      assert.strictEqual(num(await page.textContent("[data-testid=solde]")), 300);
+    });
+    await t(`[${label}] administration : transmettre puis signaler une rupture`, async () => {
+      await page.goto(BASE + "#/admin");
+      await page.waitForSelector("text=à suivre");
+      await shot("5-admin");
+      const row = page.locator("tr[data-order='00129']");
+      await row.getByRole("button", { name: "Transmettre", exact: true }).click();
+      await page.locator("tr[data-order='00129']").getByRole("button", { name: "Signaler une rupture" }).click();
+      await page.waitForSelector("tr[data-order='00129'] .chip-choix_attendu");
+    });
+    await t(`[${label}] suivi : trois remplacements proposés, aucun choix sans sélection`, async () => {
+      await page.goto(BASE + "#/suivi");
+      await page.waitForSelector("section.choice");
+      assert.strictEqual(await page.locator("section.choice input[type=radio]").count(), 3);
+      await shot("6-suivi-choix");
+      await page.click("section.choice .btn");
+      await page.waitForSelector("text=Sélectionnez un article.");
+    });
+    await t(`[${label}] choix d'un remplacement moins cher : points restitués`, async () => {
+      // Enceinte 900 : le plus proche est 800 (bons) -> écart négatif, restitué
+      await page.locator("section.choice label.alt", { hasText: "Bons d'achat" }).click();
+      await page.click("section.choice .btn");
+      await page.waitForSelector("section.choice", { state: "detached" });
+      await page.goto(BASE + "#/catalogue");
+      assert.strictEqual(num(await page.textContent("[data-testid=solde]")), 400);
+    });
+    await t(`[${label}] aucune barre de défilement horizontale (catalogue)`, async () => {
+      if (label !== "mobile") return;
+      const o = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      assert(o <= 0, "débordement de " + o + " px");
+    });
+    await t(`[${label}] déconnexion : retour à la connexion`, async () => {
+      if (label !== "mobile") return;
+      await page.click("text=Quitter");
+      await page.waitForSelector("text=Votre cadeau.");
+    });
+    await t(`[${label}] texte hostile affiché comme du texte (pas de HTML injecté)`, async () => {
+      await page.goto(BASE + "#/article/%3Cimg%20src%3Dx%20onerror%3Dwindow.__xss%3D1%3E");
+      assert.strictEqual(await page.evaluate(() => window.__xss), undefined);
+    });
+    await ctx.close();
+  }
+  await browser.close();
+
+  results.forEach(([s, n]) => console.log(s.padEnd(6), n));
+  if (errors.length) { console.log("Erreurs console/JS :"); errors.forEach((e) => console.log("  -", e)); }
+  const bad = results.filter((r) => r[0] !== "OK").length + errors.length;
+  console.log(bad ? `\n${bad} problème(s)` : `\nTous les tests passent (${results.length}).`);
+  process.exit(bad ? 1 : 0);
+})();
