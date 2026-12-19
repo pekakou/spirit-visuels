@@ -47,9 +47,28 @@ const num = (s) => parseInt(s.replace(/\D/g, ""), 10);
     });
     await t(`[${label}] filtre par catégorie`, async () => {
       await page.click("role=tab[name='Bons d\\'achat']");
-      assert.strictEqual(await page.locator("a.gift").count(), 1);
-      await page.click("role=tab[name='Tout']");
-      assert.strictEqual(await page.locator("a.gift").count(), 11);
+      assert.strictEqual(await page.locator("article.card").count(), 1);
+      await page.click("role=tab[name='Tous les cadeaux']");
+      assert.strictEqual(await page.locator("article.card").count(), 11);
+    });
+    await t(`[${label}] recherche, tri et favoris`, async () => {
+      await page.fill("#q", "enceinte");
+      assert.strictEqual(await page.locator("article.card").count(), 1);
+      await page.fill("#q", "zzz");
+      await page.waitForSelector("text=Aucun cadeau ne correspond");
+      await page.fill("#q", "");
+      await page.selectOption("select", "decroissant");
+      assert((await page.locator("article.card h3").first().textContent()).includes("Tablette"));
+      await page.selectOption("select", "pertinence");
+      await page.click("button.fav[aria-label*='Enceinte']");
+      await page.click("role=tab[name='Mes favoris']");
+      assert.strictEqual(await page.locator("article.card").count(), 1);
+      await page.click("button.fav[aria-label*='Enceinte']");
+      await page.waitForSelector("text=Aucun favori pour le moment");
+      await page.click("role=tab[name='Tous les cadeaux']");
+    });
+    await t(`[${label}] une carte affiche l'écart de points quand le solde est insuffisant`, async () => {
+      await page.waitForSelector("article[data-gift=tab] >> text=Encore 2 300 pts");
     });
     await t(`[${label}] article trop cher : commande bloquée`, async () => {
       await page.goto(BASE + "#/article/tab");
@@ -104,7 +123,7 @@ const num = (s) => parseInt(s.replace(/\D/g, ""), 10);
     });
     await t(`[${label}] déconnexion : retour à la connexion`, async () => {
       if (label !== "mobile") return;
-      await page.click("text=Quitter");
+      await page.locator(".tabbar").getByText("Quitter").click();
       await page.waitForSelector("text=Votre cadeau.");
     });
     await t(`[${label}] texte hostile affiché comme du texte (pas de HTML injecté)`, async () => {

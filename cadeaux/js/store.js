@@ -41,6 +41,13 @@
     state: function () { return state; },
     reset: function () { state = seed(); save(); },
     gift: gift,
+    favs: function () { return state.favs || []; },
+    toggleFav: function (id) {
+      state.favs = state.favs || [];
+      var i = state.favs.indexOf(id);
+      if (i >= 0) state.favs.splice(i, 1); else state.favs.push(id);
+      save();
+    },
     login: function () { state.loggedIn = true; save(); },
     logout: function () { state.loggedIn = false; save(); },
     balance: function () { return state.ledger.reduce(function (s, l) { return s + l.delta; }, 0); },

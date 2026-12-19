@@ -76,40 +76,95 @@
       form);
   }
 
-  var currentCat = "Tout";
-  function giftRow(g) {
-    return h("a", { class: "gift", href: "#/article/" + g.id },
-      h("div", { class: "pic", "aria-hidden": "true" }, "Photo"),
-      h("div", { class: "gift-info" },
-        g.tag ? h("div", { class: "tag" }, g.tag) : null,
-        h("div", { class: "gift-name" }, g.name),
-        h("div", { class: "muted xs" }, (g.note ? g.note + " · " : "") + g.cat)),
-      h("div", { class: "gift-pts" }, h("b", {}, fmt(g.points)), h("span", { class: "muted xs" }, "points")));
+  /* Illustration provisoire d'un cadeau (aplat aux couleurs SPIRIT + motif). */
+  var SVGNS = "http://www.w3.org/2000/svg";
+  function art(g, cls) {
+    var i = window.GIFTS.indexOf(g), tint = window.ART_TINTS[i % window.ART_TINTS.length];
+    var wrap = h("div", { class: "art " + (cls || ""), style: "background:" + tint.bg, "aria-hidden": "true" });
+    var svg = document.createElementNS(SVGNS, "svg");
+    svg.setAttribute("viewBox", "0 0 120 100");
+    svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
+    svg.innerHTML = window.ART[g.id](tint.a, tint.b); /* contenu constant défini dans data.js */
+    wrap.appendChild(svg);
+    return wrap;
+  }
+
+  var currentCat = "Tout", shopQuery = "", shopSort = "pertinence";
+  function heart(on) {
+    var s = document.createElementNS(SVGNS, "svg");
+    s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("width", "20"); s.setAttribute("height", "20");
+    s.innerHTML = '<path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="' + (on ? "#E2434F" : "none") + '" stroke="' + (on ? "#E2434F" : "#0E1A36") + '" stroke-width="2"/>';
+    return s;
+  }
+  function giftCard(g, bal, rerender) {
+    var fav = S.favs().indexOf(g.id) >= 0, miss = g.points - bal, can = miss <= 0;
+    var favBtn = h("button", { class: "fav" + (fav ? " on" : ""), type: "button", "aria-label": (fav ? "Retirer des favoris : " : "Ajouter aux favoris : ") + g.name, "aria-pressed": fav ? "true" : "false", onclick: function (e) { e.preventDefault(); e.stopPropagation(); S.toggleFav(g.id); rerender(); } }, heart(fav));
+    return h("article", { class: "card", "data-gift": g.id },
+      h("a", { class: "card-link", href: "#/article/" + g.id, "aria-label": g.name },
+        h("div", { class: "card-art" }, art(g), g.tag ? h("span", { class: "tagpill" }, g.tag) : null),
+        h("div", { class: "card-body" },
+          h("small", {}, g.cat),
+          h("h3", {}, g.name),
+          h("p", {}, g.desc || ""),
+          h("div", { class: "card-foot" },
+            h("span", { class: "price" }, fmt(g.points), h("i", {}, " pts")),
+            can ? h("span", { class: "go" }, "Choisir") : h("span", { class: "need" }, "Encore " + fmt(miss) + " pts")),
+          can ? null : h("div", { class: "bar thin-bar" }, h("div", { style: "width:" + Math.max(4, Math.min(100, Math.round(bal / g.points * 100))) + "%" })))),
+      favBtn);
   }
   function viewCatalogue() {
     var bal = S.balance();
     var next = window.GIFTS.filter(function (g) { return g.points > bal; }).sort(function (a, b) { return a.points - b.points; })[0];
-    var cats = ["Tout"].concat(window.CATEGORIES);
-    var list = window.GIFTS.filter(function (g) { return currentCat === "Tout" || g.cat === currentCat; });
-    var progress = null;
-    if (next) {
-      var pct = Math.min(100, Math.round(bal / next.points * 100));
-      progress = h("div", { class: "next" },
-        h("div", { class: "next-top" }, h("span", {}, h("span", { class: "muted" }, "Prochain cadeau · "), h("b", {}, next.name)), h("span", { class: "muted" }, fmt(next.points) + " pts")),
-        h("div", { class: "bar", role: "progressbar", "aria-valuenow": pct, "aria-valuemin": 0, "aria-valuemax": 100 }, h("div", { style: "width:" + pct + "%" })),
-        h("div", { class: "muted xs" }, "Encore " + fmt(next.points - bal) + " points"));
+    var cats = ["Tout"].concat(window.CATEGORIES, ["Mes favoris"]);
+    var grid = h("div", { class: "grid", "data-testid": "grille" });
+    var count = h("span", { class: "muted sm", "aria-live": "polite" });
+    function fill() {
+      var fav = S.favs();
+      var list = window.GIFTS.filter(function (g) {
+        if (currentCat === "Mes favoris") { if (fav.indexOf(g.id) < 0) return false; }
+        else if (currentCat !== "Tout" && g.cat !== currentCat) return false;
+        var q = shopQuery.trim().toLowerCase();
+        return !q || (g.name + " " + g.cat + " " + (g.desc || "")).toLowerCase().indexOf(q) >= 0;
+      });
+      if (shopSort === "croissant") list.sort(function (a, b) { return a.points - b.points; });
+      else if (shopSort === "decroissant") list.sort(function (a, b) { return b.points - a.points; });
+      else list.sort(function (a, b) { return (b.tag ? 1 : 0) - (a.tag ? 1 : 0) || a.points - b.points; });
+      count.textContent = list.length + (list.length > 1 ? " cadeaux" : " cadeau");
+      grid.replaceChildren.apply(grid, list.length ? list.map(function (g) { return giftCard(g, bal, render); }) : [h("p", { class: "empty" }, currentCat === "Mes favoris" ? "Aucun favori pour le moment : touchez le cœur d'un cadeau pour le garder ici." : "Aucun cadeau ne correspond à votre recherche.")]);
     }
-    return shell(h("div", {},
-      h("div", { class: "top" }, logo(false, 26), h("span", { class: "muted sm" }, S.state().user.name)),
-      h("div", { class: "balance" },
-        h("div", { class: "muted sm" }, "Compte points de l'agence " + S.state().user.agence),
-        h("div", { class: "balance-line" }, h("span", { class: "big", "data-testid": "solde" }, fmt(bal)), h("span", { class: "unit" }, "points")),
-        h("div", { class: "muted xs" }, fmt(S.earned()) + " gagnés · " + fmt(S.used()) + " utilisés")),
-      progress,
-      h("div", { class: "tabs", role: "tablist" }, cats.map(function (c) {
-        return h("button", { class: "t" + (c === currentCat ? " on" : ""), role: "tab", "aria-selected": c === currentCat ? "true" : "false", type: "button", onclick: function () { currentCat = c; render(); } }, c);
-      })),
-      list.map(giftRow)), "catalogue");
+    var search = h("input", { id: "q", type: "search", placeholder: "Rechercher un cadeau", "aria-label": "Rechercher un cadeau", value: shopQuery, oninput: function (e) { shopQuery = e.target.value; fill(); } });
+    var sort = h("select", { "aria-label": "Trier", onchange: function (e) { shopSort = e.target.value; fill(); } },
+      [["pertinence", "Les plus choisis"], ["croissant", "Prix croissant"], ["decroissant", "Prix décroissant"]].map(function (o) { return h("option", { value: o[0], selected: o[0] === shopSort }, o[1]); }));
+    fill();
+    var pct = next ? Math.min(100, Math.round(bal / next.points * 100)) : 100;
+    return h("div", { class: "shop" },
+      h("header", { class: "shop-bar" },
+        logo(true, 28),
+        h("nav", { class: "shop-nav", "aria-label": "Navigation" }, h("a", { class: "on", href: "#/catalogue", "aria-current": "page" }, "Catalogue"), h("a", { href: "#/suivi" }, "Mes commandes"),
+          h("button", { type: "button", onclick: function () { S.logout(); go("#/login"); } }, "Quitter")),
+        h("span", { class: "shop-user" }, S.state().user.name)),
+      h("main", { class: "shop-main" },
+        h("section", { class: "shop-hero" },
+          h("div", { class: "hero-l" },
+            h("div", { class: "kicker-l" }, "COMPTE POINTS DE L'AGENCE " + S.state().user.agence.toUpperCase()),
+            h("div", { class: "balance-line" }, h("span", { class: "big light", "data-testid": "solde" }, fmt(bal)), h("span", { class: "unit-l" }, "points")),
+            h("div", { class: "hero-sub" }, fmt(S.earned()) + " gagnés · " + fmt(S.used()) + " utilisés")),
+          next ? h("div", { class: "hero-r" },
+            h("div", { class: "kicker-l" }, "PROCHAIN CADEAU"),
+            h("div", { class: "hero-next" }, next.name),
+            h("div", { class: "bar on-dark", role: "progressbar", "aria-valuenow": pct, "aria-valuemin": 0, "aria-valuemax": 100 }, h("div", { style: "width:" + pct + "%" })),
+            h("div", { class: "hero-sub" }, "Encore " + fmt(next.points - bal) + " points sur " + fmt(next.points))) : null),
+        h("div", { class: "shop-tools" },
+          h("div", { class: "chips", role: "tablist", "aria-label": "Catégories" }, cats.map(function (c) {
+            return h("button", { class: "chip-f" + (c === currentCat ? " on" : ""), role: "tab", "aria-selected": c === currentCat ? "true" : "false", type: "button", onclick: function () { currentCat = c; render(); } }, c === "Tout" ? "Tous les cadeaux" : c);
+          })),
+          h("div", { class: "shop-find" }, search, sort)),
+        count,
+        grid),
+      h("nav", { class: "tabbar", "aria-label": "Navigation mobile" },
+        tab("Catalogue", "#/catalogue", true),
+        tab("Mes commandes", "#/suivi", false),
+        h("button", { class: "tab", type: "button", onclick: function () { S.logout(); go("#/login"); } }, "Quitter")));
   }
 
   function viewArticle(id) {
@@ -133,7 +188,7 @@
       h("div", { class: "muted sm after" }, "Solde de l'agence après commande ", h("b", {}, enough ? fmt(bal - g.points) + " points" : "insuffisant")),
       h("button", { class: "btn", type: "submit", disabled: !enough }, "Commander pour " + fmt(g.points) + " points"));
     return h("div", { class: "phone" }, h("div", { class: "phone-body flush" },
-      h("div", { class: "hero-pic", "aria-hidden": "true" }, "Photo", h("a", { class: "back", href: "#/catalogue" }, "Retour")),
+      h("div", { class: "hero-pic" }, art(g, "big-art"), h("a", { class: "back", href: "#/catalogue" }, "Retour")),
       h("div", { class: "pad" },
         h("div", { class: "kicker" }, g.cat.toUpperCase() + (g.tag ? " · " + g.tag : "")),
         h("h1", { class: "title" }, g.name),
@@ -287,7 +342,7 @@
       case "admin": view = viewAdmin(); break;
       default: view = notFound();
     }
-    document.body.className = route === "login" ? "dark" : (route === "admin" ? "wide" : "");
+    document.body.className = route === "login" ? "dark" : (route === "admin" ? "wide" : (route === "catalogue" ? "shopwide" : ""));
     app.replaceChildren(view);
     window.scrollTo(0, 0);
   }

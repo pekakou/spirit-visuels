@@ -159,3 +159,66 @@ body.wide{background:var(--fond)}
   .admin-main .huge{font-size:36px}
 }
 @media (prefers-reduced-motion:no-preference){.btn,.mini{transition:background .15s,color .15s}}
+
+/* ===== Catalogue : grille de cartes, dans l'esprit du catalogue BDU, aux règles SPIRIT (angles droits, sans ombre) ===== */
+.art{display:flex;align-items:center;justify-content:center;width:100%}
+.art svg{width:66%;height:78%;display:block}
+.hero-pic{padding:0}
+.hero-pic .art{height:100%}
+.shop{min-height:100vh;min-height:100dvh;background:var(--fond);padding-bottom:72px}
+.shop-bar{background:var(--nuit);color:var(--fond);padding:0 16px;min-height:60px;display:flex;align-items:center;gap:24px;position:sticky;top:0;z-index:10}
+.shop-nav{display:none;flex:1;gap:28px;font-size:13px}
+.shop-nav a,.shop-nav button{background:none;border:0;color:var(--pale);padding:20px 0;cursor:pointer;font-size:13px}
+.shop-nav .on{color:#fff;font-weight:600;border-bottom:2px solid var(--rouge)}
+.shop-user{margin-left:auto;font-size:12px;color:var(--pale)}
+.shop-main{max-width:1180px;margin:0 auto;padding:16px 16px 32px}
+.shop-hero{background:var(--nuit);color:var(--fond);border-top:3px solid var(--rouge);padding:22px 20px;display:grid;gap:22px}
+.kicker-l{font-size:10px;letter-spacing:.16em;color:var(--pale)}
+.big.light{color:#fff;font-size:64px}
+.unit-l{font-size:15px;font-weight:600;color:var(--pastel)}
+.hero-sub{font-size:12px;color:var(--pale);margin-top:4px}
+.hero-next{font-size:20px;font-weight:600;line-height:1.2;margin:6px 0 4px}
+.bar.on-dark{background:var(--nuit2);height:6px;margin:12px 0 8px}
+.shop-tools{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
+.chip-f{flex:none;background:#fff;border:1px solid var(--ligne);padding:0 14px;min-height:40px;font-size:13px;font-weight:600;cursor:pointer;color:var(--nuit)}
+.chip-f:hover{border-color:var(--nuit)}
+.chip-f.on{background:var(--nuit);border-color:var(--nuit);color:#fff}
+.shop-find{display:flex;gap:8px}
+.shop-find input,.shop-find select{background:#fff;border:1px solid var(--ligne);min-height:44px;padding:0 12px;font-size:14px}
+.shop-find input{flex:1;min-width:0}
+.shop-main>.muted{display:block;margin:14px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.empty{grid-column:1/-1;padding:32px 0;color:var(--gris);font-size:14px}
+.card{position:relative;background:#fff;border:1px solid var(--ligne);display:flex;flex-direction:column}
+.card:hover{border-color:var(--nuit)}
+.card-link{display:flex;flex-direction:column;flex:1}
+.card-art{position:relative}
+.card-art .art{aspect-ratio:6/5}
+.tagpill{position:absolute;left:0;top:10px;background:var(--rouge);color:#fff;font-size:10px;font-weight:600;letter-spacing:.08em;padding:4px 8px}
+.fav{position:absolute;right:8px;top:8px;width:44px;height:44px;background:#fff;border:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.fav:hover{background:var(--fond)}
+.card-body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
+.card-body small{font-size:10px;letter-spacing:.08em;color:var(--gris);text-transform:uppercase}
+.card-body h3{margin:0;font-size:14px;font-weight:600;line-height:1.3}
+.card-body p{font-size:12px;color:var(--gris);line-height:1.45;margin-bottom:6px}
+.card-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:6px;flex-wrap:wrap}
+.price{font-size:20px;font-weight:800}
+.price i{font-size:11px;font-weight:400;font-style:normal;color:var(--gris)}
+.go{font-size:12px;font-weight:600;color:var(--rouge-txt)}
+.need{font-size:11px;font-weight:600;color:var(--gris)}
+.thin-bar{height:3px;margin:8px 0 0}
+.shop .tabbar{display:flex}
+body.shopwide{background:var(--fond)}
+@media (min-width:640px){
+  .shop{padding-bottom:0}
+  .shop-bar{padding:0 40px}
+  .shop-nav{display:flex}
+  .shop .tabbar{display:none}
+  .shop-main{padding:28px 40px 56px}
+  .shop-hero{grid-template-columns:1.1fr 1fr;align-items:end;padding:32px 36px}
+  .shop-tools{flex-direction:row;justify-content:space-between;align-items:center}
+  .shop-find{width:420px}
+}
+@media (min-width:768px){ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px} }
+@media (min-width:1100px){ .grid{grid-template-columns:repeat(4,minmax(0,1fr))} }
