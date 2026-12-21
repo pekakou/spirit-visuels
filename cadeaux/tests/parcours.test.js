@@ -8,7 +8,7 @@ const SHOTS = process.env.SHOTS_DIR || "";
 const results = [];
 async function t(name, fn) {
   try { await fn(); results.push(["OK", name]); }
-  catch (e) { results.push(["ÉCHEC", name + " : " + e.message.split("\n")[0]]); }
+  catch (e) { const loc = ((e.stack || "").split("\n").find((l) => l.includes("parcours.test.js")) || "").trim(); results.push(["ÉCHEC", name + " : " + e.message.split("\n").slice(0, 4).join(" | ") + " " + loc]); }
 }
 const num = (s) => parseInt(s.replace(/\D/g, ""), 10);
 
@@ -72,7 +72,7 @@ const num = (s) => parseInt(s.replace(/\D/g, ""), 10);
     });
     await t(`[${label}] article trop cher : commande bloquée`, async () => {
       await page.goto(BASE + "#/article/tab");
-      assert(await page.locator("button.btn").isDisabled());
+      assert(await page.locator("button[type=submit]").isDisabled());
     });
     await t(`[${label}] commande de l'enceinte : validation exigée puis débit de 900 points`, async () => {
       await page.goto(BASE + "#/article/spk");
@@ -116,6 +116,54 @@ const num = (s) => parseInt(s.replace(/\D/g, ""), 10);
       await page.goto(BASE + "#/catalogue");
       assert.strictEqual(num(await page.textContent("[data-testid=solde]")), 400);
     });
+    await t(`[${label}] panier : ajout, quantité, limites du solde, validation en une commande`, async () => {
+      await page.evaluate(() => localStorage.clear());
+      await page.goto(BASE + "#/login");
+      await page.reload();
+      await page.waitForSelector("text=Votre cadeau.");
+      await page.click("button[type=submit]");
+      await page.waitForSelector("[data-testid=solde]");
+      assert.strictEqual(num(await page.textContent("[data-testid=solde]")), 1200);
+      // ajoute le petit-déjeuner (600) et le trophée (400) = 1000
+      await page.click("article[data-gift=pdej] button.add");
+      await page.click("article[data-gift=troph] button.add");
+      // reste 200 : plus aucun cadeau ajoutable, l'écart s'affiche
+      assert.strictEqual(await page.locator("button.add").count(), 0);
+      await page.waitForSelector("article[data-gift=troph] >> text=Encore 200 pts");
+      await shot("7-catalogue-panier");
+      await page.goto(BASE + "#/panier");
+      await page.waitForSelector("[data-testid=total-panier]");
+      assert.strictEqual(num(await page.textContent("[data-testid=total-panier]")), 1000);
+      await shot("8-panier");
+      // le + est bloqué par le solde
+      assert(await page.locator("[data-line=troph] button[aria-label^='Ajouter un exemplaire']").isDisabled());
+      // retirer le trophée libère 400 points
+      await page.click("[data-line=troph] button[aria-label^='Retirer un exemplaire']");
+      assert.strictEqual(await page.locator("[data-line=troph]").count(), 0);
+      assert.strictEqual(num(await page.textContent("[data-testid=total-panier]")), 600);
+      // + sur le petit-déjeuner : 1200 au total, accepté (solde 1200)
+      await page.click("[data-line=pdej] button[aria-label^='Ajouter un exemplaire']");
+      assert.strictEqual(num(await page.textContent("[data-testid=total-panier]")), 1200);
+      // validation sans adresse : refusée
+      await page.click("button.btn[type=submit]");
+      await page.waitForSelector("text=Indiquez l'adresse de livraison.");
+      await page.fill("#p-adr", "Cocody, rue des Jardins");
+      await page.fill("#p-ctc", "07 00 00 00 00");
+      await page.click("button.btn[type=submit]");
+      await page.waitForSelector("text=validées");
+      assert((await page.textContent(".phone-body")).includes("−1" ) || (await page.textContent(".phone-body")).includes("1200") || (await page.textContent(".phone-body")).includes("1\u202f200"));
+      await shot("9-panier-confirmation");
+      await page.goto(BASE + "#/catalogue");
+      assert.strictEqual(num(await page.textContent("[data-testid=solde]")), 0);
+      await page.goto(BASE + "#/panier");
+      await page.waitForSelector("text=Votre panier est vide.");
+      await page.goto(BASE + "#/admin");
+      assert.strictEqual(await page.locator("tr[data-order='00129'], tr[data-order='00130']").count(), 2);
+    });
+    await t(`[${label}] panier : article trop cher refusé depuis la fiche`, async () => {
+      await page.goto(BASE + "#/article/tab");
+      assert(await page.locator("button:has-text('Ajouter au panier')").isDisabled());
+    });
     await t(`[${label}] aucune barre de défilement horizontale (catalogue)`, async () => {
       if (label !== "mobile") return;
       const o = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
@@ -123,6 +171,7 @@ const num = (s) => parseInt(s.replace(/\D/g, ""), 10);
     });
     await t(`[${label}] déconnexion : retour à la connexion`, async () => {
       if (label !== "mobile") return;
+      await page.goto(BASE + "#/catalogue");
       await page.locator(".tabbar").getByText("Quitter").click();
       await page.waitForSelector("text=Votre cadeau.");
     });

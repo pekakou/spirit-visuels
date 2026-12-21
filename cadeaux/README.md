@@ -17,7 +17,7 @@ Ouvrir http://127.0.0.1:8123/ (espace bénéficiaire) et http://127.0.0.1:8123/#
 
 | Élément | État |
 | --- | --- |
-| Parcours bénéficiaire (connexion, catalogue, fiche, commande, suivi, choix de remplacement) | Fonctionnel |
+| Parcours bénéficiaire (connexion, catalogue, favoris, panier, fiche, commande, suivi, choix de remplacement) | Fonctionnel |
 | Débit, écart de prix et recréditation des points | Fonctionnel, règles du cahier des charges |
 | Espace administrateur (transmettre, rupture, expédition, livraison) | Fonctionnel |
 | Données (solde, commandes) | Simulées, conservées dans le navigateur (`localStorage`) |
@@ -32,4 +32,4 @@ Base de données et API (comptes, ledger de points, commandes), vraie authentifi
 
 ## Tests
 
-Avec le serveur lancé : `node tests/parcours.test.js` (Playwright, mobile et ordinateur, 28 contrôles).
+Avec le serveur lancé : `node tests/parcours.test.js` (Playwright, mobile et ordinateur, 36 contrôles).

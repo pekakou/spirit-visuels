@@ -44,8 +44,10 @@
       h("nav", { class: "tabbar", "aria-label": "Navigation" },
         tab("Catalogue", "#/catalogue", active === "catalogue"),
         tab("Mes commandes", "#/suivi", active === "suivi"),
+        tab(cartLabel(), "#/panier", active === "panier"),
         h("button", { class: "tab", type: "button", onclick: function () { S.logout(); go("#/login"); } }, "Quitter")));
   }
+  function cartLabel() { var n = S.cartCount(); return n ? "Panier (" + n + ")" : "Panier"; }
   function tab(label, href, on) {
     return h("a", { class: "tab" + (on ? " on" : ""), href: href, "aria-current": on ? "page" : null }, label);
   }
@@ -97,7 +99,8 @@
     return s;
   }
   function giftCard(g, bal, rerender) {
-    var fav = S.favs().indexOf(g.id) >= 0, miss = g.points - bal, can = miss <= 0;
+    var rest = S.cartRest(), fav = S.favs().indexOf(g.id) >= 0, miss = g.points - rest, can = miss <= 0;
+    var inCart = (S.cart().find(function (l) { return l.id === g.id; }) || {}).qty || 0;
     var favBtn = h("button", { class: "fav" + (fav ? " on" : ""), type: "button", "aria-label": (fav ? "Retirer des favoris : " : "Ajouter aux favoris : ") + g.name, "aria-pressed": fav ? "true" : "false", onclick: function (e) { e.preventDefault(); e.stopPropagation(); S.toggleFav(g.id); rerender(); } }, heart(fav));
     return h("article", { class: "card", "data-gift": g.id },
       h("a", { class: "card-link", href: "#/article/" + g.id, "aria-label": g.name },
@@ -108,8 +111,10 @@
           h("p", {}, g.desc || ""),
           h("div", { class: "card-foot" },
             h("span", { class: "price" }, fmt(g.points), h("i", {}, " pts")),
-            can ? h("span", { class: "go" }, "Choisir") : h("span", { class: "need" }, "Encore " + fmt(miss) + " pts")),
-          can ? null : h("div", { class: "bar thin-bar" }, h("div", { style: "width:" + Math.max(4, Math.min(100, Math.round(bal / g.points * 100))) + "%" })))),
+            can ? null : h("span", { class: "need" }, "Encore " + fmt(miss) + " pts")),
+          can ? null : h("div", { class: "bar thin-bar" }, h("div", { style: "width:" + Math.max(4, Math.min(100, Math.round(Math.max(rest, 0) / g.points * 100))) + "%" })),
+          inCart ? h("div", { class: "incart" }, inCart + " dans le panier") : null)),
+      can ? h("button", { class: "add", type: "button", "aria-label": "Ajouter au panier : " + g.name, onclick: function () { S.cartAdd(g.id); rerender(); } }, inCart ? "Ajouter encore" : "Ajouter au panier") : null,
       favBtn);
   }
   function viewCatalogue() {
@@ -140,7 +145,7 @@
     return h("div", { class: "shop" },
       h("header", { class: "shop-bar" },
         logo(true, 28),
-        h("nav", { class: "shop-nav", "aria-label": "Navigation" }, h("a", { class: "on", href: "#/catalogue", "aria-current": "page" }, "Catalogue"), h("a", { href: "#/suivi" }, "Mes commandes"),
+        h("nav", { class: "shop-nav", "aria-label": "Navigation" }, h("a", { class: "on", href: "#/catalogue", "aria-current": "page" }, "Catalogue"), h("a", { href: "#/suivi" }, "Mes commandes"), h("a", { href: "#/panier", "data-testid": "lien-panier" }, cartLabel()),
           h("button", { type: "button", onclick: function () { S.logout(); go("#/login"); } }, "Quitter")),
         h("span", { class: "shop-user" }, S.state().user.name)),
       h("main", { class: "shop-main" },
@@ -164,6 +169,7 @@
       h("nav", { class: "tabbar", "aria-label": "Navigation mobile" },
         tab("Catalogue", "#/catalogue", true),
         tab("Mes commandes", "#/suivi", false),
+        tab(cartLabel(), "#/panier", false),
         h("button", { class: "tab", type: "button", onclick: function () { S.logout(); go("#/login"); } }, "Quitter")));
   }
 
@@ -186,7 +192,8 @@
       h("div", { class: "field" }, h("label", { for: "ctc" }, "Contact pour la livraison"), ctc),
       err,
       h("div", { class: "muted sm after" }, "Solde de l'agence après commande ", h("b", {}, enough ? fmt(bal - g.points) + " points" : "insuffisant")),
-      h("button", { class: "btn", type: "submit", disabled: !enough }, "Commander pour " + fmt(g.points) + " points"));
+      h("button", { class: "btn", type: "submit", disabled: !enough }, "Commander pour " + fmt(g.points) + " points"),
+      h("button", { class: "btn ghost-btn nomt", type: "button", disabled: S.cartRest() < g.points, onclick: function () { var r = S.cartAdd(g.id); if (r.error) { err.textContent = r.error; return; } go("#/panier"); } }, "Ajouter au panier"));
     return h("div", { class: "phone" }, h("div", { class: "phone-body flush" },
       h("div", { class: "hero-pic" }, art(g, "big-art"), h("a", { class: "back", href: "#/catalogue" }, "Retour")),
       h("div", { class: "pad" },
@@ -200,26 +207,73 @@
         form)));
   }
 
-  function viewConfirmation(id) {
-    var o = S.order(id);
-    if (!o || !o.mine) return notFound();
-    var g = S.gift(o.itemId);
+  function viewConfirmation(arg) {
+    var ids = String(arg).split(",").filter(Boolean).slice(0, 50);
+    var orders = ids.map(function (i) { return S.order(i); });
+    if (!orders.length || orders.some(function (o) { return !o || !o.mine; })) return notFound();
+    var total = orders.reduce(function (s, o) { return s + o.points; }, 0);
+    var due = Math.max.apply(null, orders.map(S.dueDate));
     function step(on, when, what) {
       return h("li", { class: on ? "now" : "" }, h("span", { class: "dot" }), h("div", {}, h("b", {}, when), h("div", { class: "muted sm" }, what)));
     }
+    var many = orders.length > 1;
     return h("div", { class: "phone" }, h("div", { class: "phone-body" },
       logo(false, 26),
-      h("div", { class: "kicker mt" }, "COMMANDE N° " + o.id),
-      h("h1", { class: "huge" }, h("span", { class: "thin" }, "Commande "), h("span", { class: "bold" }, "validée")),
-      h("p", { class: "muted" }, g.name),
-      h("div", { class: "recap" }, h("span", {}, "Points débités"), h("b", {}, "−" + fmt(o.points))),
+      h("div", { class: "kicker mt" }, many ? "COMMANDES N° " + orders[0].id + " À " + orders[orders.length - 1].id : "COMMANDE N° " + orders[0].id),
+      h("h1", { class: "huge" }, h("span", { class: "thin" }, many ? "Commandes " : "Commande "), h("span", { class: "bold" }, many ? "validées" : "validée")),
+      h("ul", { class: "recap-list" }, orders.map(function (o) { return h("li", {}, h("span", {}, S.gift(o.itemId).name), h("b", {}, fmt(o.points))); })),
+      h("div", { class: "recap" }, h("span", {}, "Points débités"), h("b", {}, "−" + fmt(total))),
       h("div", { class: "balance-line" }, h("span", { class: "big m" }, fmt(S.balance())), h("span", { class: "unit" }, "points restants à l'agence")),
       h("ol", { class: "steps" },
-        step(true, "Aujourd'hui", "Commande transmise au marchand."),
+        step(true, "Aujourd'hui", many ? "Commandes transmises aux marchands." : "Commande transmise au marchand."),
         step(false, "Sous 3 jours", "Le marchand confirme ou propose des remplacements."),
-        step(false, "Sous 2 semaines", "Livraison au plus tard le " + fmtDate(S.dueDate(o)) + ".")),
-      h("a", { class: "btn ghost-btn", href: "#/suivi" }, "Suivre ma commande"),
+        step(false, "Sous 2 semaines", "Livraison au plus tard le " + fmtDate(due) + ".")),
+      h("a", { class: "btn ghost-btn", href: "#/suivi" }, many ? "Suivre mes commandes" : "Suivre ma commande"),
       h("a", { class: "link", href: "#/catalogue" }, "Retour au catalogue")));
+  }
+
+  function viewPanier() {
+    var lines = S.cart();
+    var err = h("p", { class: "err", role: "alert" });
+    var body;
+    if (!lines.length) {
+      body = h("div", { class: "empty-cart" }, h("p", { class: "muted" }, "Votre panier est vide."), h("a", { class: "btn ghost-btn", href: "#/catalogue" }, "Voir le catalogue"));
+    } else {
+      var adr = h("textarea", { id: "p-adr", rows: "2", placeholder: "Quartier, rue, repère", required: true });
+      var ctc = h("input", { id: "p-ctc", type: "tel", inputmode: "tel", placeholder: "07 00 00 00 00", required: true });
+      var total = S.cartTotal(), after = S.balance() - total;
+      body = h("div", {},
+        h("ul", { class: "cart-lines" }, lines.map(function (l) {
+          var g = S.gift(l.id);
+          return h("li", { class: "cart-line", "data-line": l.id },
+            h("div", { class: "cart-thumb" }, art(g)),
+            h("div", { class: "cart-info" },
+              h("b", {}, g.name),
+              h("span", { class: "muted xs" }, fmt(g.points) + " points l'unité"),
+              h("div", { class: "qty" },
+                h("button", { type: "button", "aria-label": "Retirer un exemplaire : " + g.name, onclick: function () { S.cartSet(l.id, l.qty - 1); render(); } }, "−"),
+                h("span", { "aria-live": "polite" }, String(l.qty)),
+                h("button", { type: "button", "aria-label": "Ajouter un exemplaire : " + g.name, disabled: S.cartRest() < g.points || l.qty >= 10, onclick: function () { S.cartSet(l.id, l.qty + 1); render(); } }, "+"),
+                h("button", { class: "rm", type: "button", onclick: function () { S.cartSet(l.id, 0); render(); } }, "Supprimer"))),
+            h("div", { class: "cart-pts" }, fmt(g.points * l.qty)));
+        })),
+        h("div", { class: "recap" }, h("span", {}, "Total du panier"), h("b", { "data-testid": "total-panier" }, fmt(total) + " points")),
+        h("div", { class: "muted sm after" }, "Solde de l'agence après commande ", h("b", {}, fmt(after) + " points")),
+        h("form", { novalidate: true, class: "cart-form", onsubmit: function (e) {
+          e.preventDefault();
+          if (!adr.value.trim()) { err.textContent = "Indiquez l'adresse de livraison."; adr.focus(); return; }
+          if (ctc.value.replace(/\D/g, "").length !== 10) { err.textContent = "Indiquez un numéro de contact à 10 chiffres."; ctc.focus(); return; }
+          var r = S.checkout({ adresse: adr.value.trim().slice(0, 300), contact: ctc.value.trim().slice(0, 20) });
+          if (r.error) { err.textContent = r.error; return; }
+          go("#/confirmation/" + r.ids.join(","));
+        } },
+          h("div", { class: "field" }, h("label", { for: "p-adr" }, "Adresse de livraison"), adr),
+          h("div", { class: "field" }, h("label", { for: "p-ctc" }, "Contact pour la livraison"), ctc),
+          err,
+          h("button", { class: "btn", type: "submit" }, "Valider la commande · " + fmt(total) + " points")),
+        h("button", { class: "link btn-link", type: "button", onclick: function () { S.cartClear(); render(); } }, "Vider le panier"));
+    }
+    return shell(h("div", {}, logo(false, 26), h("h1", { class: "huge sm" }, h("span", { class: "thin" }, "Mon "), h("span", { class: "bold" }, "panier")), body), "panier");
   }
 
   function viewSuivi() {
@@ -338,6 +392,7 @@
       case "catalogue": view = viewCatalogue(); break;
       case "article": view = viewArticle(arg); break;
       case "confirmation": view = viewConfirmation(arg); break;
+      case "panier": view = viewPanier(); break;
       case "suivi": view = viewSuivi(); break;
       case "admin": view = viewAdmin(); break;
       default: view = notFound();

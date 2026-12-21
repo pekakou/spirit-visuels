@@ -41,6 +41,50 @@
     state: function () { return state; },
     reset: function () { state = seed(); save(); },
     gift: gift,
+    /* ----- Panier : plusieurs cadeaux avec quantité, validés en une seule commande ----- */
+    cart: function () {
+      if (!Array.isArray(state.cart)) state.cart = [];
+      var kept = state.cart.filter(function (l) { return gift(l.id); });
+      if (kept.length !== state.cart.length) state.cart = kept; /* retire les articles qui n'existent plus, sans copier sinon */
+      return state.cart;
+    },
+    cartCount: function () { return Store.cart().reduce(function (s, l) { return s + l.qty; }, 0); },
+    cartTotal: function () { return Store.cart().reduce(function (s, l) { return s + l.qty * gift(l.id).points; }, 0); },
+    cartRest: function () { return Store.balance() - Store.cartTotal(); },
+    cartAdd: function (id) { return Store.cartSet(id, ((Store.cart().find(function (l) { return l.id === id; }) || {}).qty || 0) + 1); },
+    cartSet: function (id, qty) {
+      var g = gift(id);
+      if (!g) return { error: "Article introuvable." };
+      qty = Math.floor(Number(qty));
+      if (!(qty >= 0)) return { error: "Quantité invalide." };
+      if (qty > 10) return { error: "Maximum 10 exemplaires par cadeau." };
+      var rest = Store.cartRest(), c = Store.cart(), line = c.find(function (l) { return l.id === id; });
+      var delta = (qty - (line ? line.qty : 0)) * g.points;
+      if (delta > rest) return { error: "Solde de points insuffisant." };
+      if (qty === 0) state.cart = c.filter(function (l) { return l.id !== id; });
+      else if (line) line.qty = qty; else c.push({ id: id, qty: qty });
+      save();
+      return { ok: true };
+    },
+    cartClear: function () { state.cart = []; save(); },
+    /* Valide le panier d'un coup : tout est débité ou rien. Une commande par exemplaire. */
+    checkout: function (delivery) {
+      var c = Store.cart();
+      if (!c.length) return { error: "Le panier est vide." };
+      if (Store.cartTotal() > Store.balance()) return { error: "Solde de points insuffisant." };
+      var made = [];
+      c.forEach(function (l) {
+        for (var i = 0; i < l.qty; i++) {
+          var g = gift(l.id), id = String(state.nextId++).padStart(5, "0");
+          state.orders.push({ id: id, agence: state.user.agence, itemId: l.id, points: g.points, status: "a_transmettre", createdAt: Date.now(), mine: true, delivery: delivery });
+          state.ledger.push({ at: Date.now(), label: "Commande N° " + id, delta: -g.points });
+          made.push(id);
+        }
+      });
+      state.cart = [];
+      save();
+      return { ids: made };
+    },
     favs: function () { return state.favs || []; },
     toggleFav: function (id) {
       state.favs = state.favs || [];
