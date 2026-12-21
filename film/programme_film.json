@@ -20,9 +20,11 @@
    "publie_le": "2026-12-14 18:17"
   },
   "2026-12-21": {
-   "LI": "a_publier",
-   "CI": "a_publier",
-   "BJ": "a_publier"
+   "LI": "echec",
+   "CI": "publie",
+   "BJ": "publie",
+   "erreur_LI": "401: Could not authenticate (module linkedin:MakeAPICall, exécution 3a96516b26c942f6a9fce57050a879e7)",
+   "publie_le": "2026-12-21 18:20"
   },
   "2026-12-28": {
    "LI": "a_publier",
