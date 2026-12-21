@@ -572,11 +572,13 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Évaluation\n\nVous mesurez la satisfaction de vos clients… mais que faites-vous des insatisfaits ?\n\n⚠️ Dans la moyenne : trop souvent, leurs réponses finissent dans une moyenne, et personne ne les recontacte.\n✅ Le rappel : pourtant, un client mécontent qui est rappelé, écouté et dont le problème est réglé peut redevenir un client fidèle. Et chaque rappel révèle une cause précise à corriger.\n⚠️ L'erreur courante : considérer l'enquête comme une fin en soi, et ne regarder que le score global.\n\nIdentifiez chaque client insatisfait, rappelez-le dans un délai court, puis analysez les causes récurrentes pour agir à la source. Mesurer ne suffit pas, il faut répondre.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "echec",
+    "CI": "publie",
+    "BJ": "publie"
    },
-   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX"
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "erreur_LI": "401: Could not authenticate (linkedin:MakeAPICall)",
+   "publie_le": "2026-12-21 14:07 UTC"
   }
  ]
 }
