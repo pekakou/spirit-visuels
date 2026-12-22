@@ -594,11 +594,13 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Études\n\nEt si vos résultats d'étude étaient faussés dès la première question ?\n\n⚠️ La question suggestive oriente la réponse : « Êtes-vous satisfait de la rapidité de notre service ? » suppose déjà qu'il est rapide.\n⚠️ La question double, comme « l'accueil et le conseil », empêche de savoir ce que le client juge réellement. Et une échelle déséquilibrée, avec plus de choix positifs que négatifs, gonfle mécaniquement les scores.\n⚠️ L'erreur courante : rédiger le questionnaire d'un seul jet, sans le tester.\n\nUne idée par question, des formulations neutres, des échelles équilibrées, et un pré-test auprès de quelques répondants. Un questionnaire se teste avant de se diffuser.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "echec",
+    "CI": "publie",
+    "BJ": "publie"
    },
-   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX"
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "erreur_LI": "401: Could not authenticate (linkedin:MakeAPICall)",
+   "publie_le": "2026-12-22 14:07 UTC"
   }
  ]
 }
