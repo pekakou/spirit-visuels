@@ -616,11 +616,13 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Formation\n\nVos meilleurs collaborateurs savent ce qui fonctionne sur le terrain. Mais ce savoir reste-t-il dans leur tête ?\n\n⚠️ Le risque : quand un expert part, son savoir-faire part souvent avec lui.\n✅ Former des formateurs internes permet de transmettre ces pratiques, avec le langage et les réalités de l'entreprise. Encore faut-il qu'ils sachent transmettre : maîtriser un métier et savoir l'enseigner sont deux compétences différentes.\n⚠️ L'erreur courante : désigner un expert comme formateur, sans l'accompagner ni lui donner de méthode.\n\nChoisissez des collaborateurs reconnus et volontaires, formez-les à la pédagogie, et donnez-leur du temps dédié pour transmettre.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "echec",
+    "CI": "publie",
+    "BJ": "publie"
    },
-   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX"
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "erreur_LI": "401: Could not authenticate (linkedin:MakeAPICall) - jeton LinkedIn de la connexion Make expire ou invalide",
+   "publie_le": "2026-12-23 14:07 UTC"
   }
  ]
 }
