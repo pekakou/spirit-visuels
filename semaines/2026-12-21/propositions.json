@@ -1,6 +1,6 @@
 {
  "semaine": "2026-12-21",
- "statut": "en_attente_validation",
+ "statut": "programme",
  "envoye_le": "2026-12-18T14:56:12+00:00",
  "note": "Ligne éditoriale du 27/11/2026. Matin 7 h 58 : lundi à jeudi (rubriques), vendredi 25 décembre = Noël (jour férié CI et BJ, publication spéciale sobre). Soir 18 h 15 : lundi 21 = film SPIRIT de 63 s (film/programme_film.json, décision du 14/12, non dupliqué ici) ; mercredi 23 = publicité SPIRITMetrics ; vendredi 25 = pas de publicité (Noël). Aucun autre jour férié du 19 au 27 décembre. Aucune vidéo.",
  "posts": [
@@ -154,5 +154,7 @@
    "texte": "Et si vos résultats d'étude faisaient progresser vos équipes ?\n\nUne étude livrée n'a de valeur que si elle change quelque chose sur le terrain. SPIRITMetrics va plus loin que la mesure :\n- Comprendre : des tableaux de bord clairs, sur ordinateur, tablette et mobile, à vos couleurs.\n- Former : du micro-learning et de l'e-learning, là où les résultats le demandent.\n- Récompenser : des points et des récompenses pour encourager les progrès.\n\nDes équipes proches de vous, à Abidjan et à Cotonou.\nComprendre. Décider. Progresser.\nOffre Bronze incluse pour toute étude confiée à SPIRIT.\n\nDécouvrez SPIRITMetrics en vidéo :\nCôte d'Ivoire : https://www.spirit-ci.com/demo?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_dec2026\nBénin : https://www.spirit-bj.com/demo?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_dec2026\n\nRéservez votre démo :\nCôte d'Ivoire : +225 01 41 47 82 82\nBénin : +229 01 66 66 89 90\nÉcrivez-nous sur WhatsApp : https://wa.me/2250141478282 (Côte d'Ivoire)\n\n#SPIRITMetrics #Performance #Formation #CôteDIvoire #Bénin",
    "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/mercredi_soir_spiritmetrics_LI.png"
   }
- ]
+ ],
+ "programme_le": "2026-12-24T02:45:00+00:00",
+ "programme_par": "regle_lundi_7h"
 }
