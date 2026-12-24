@@ -82,14 +82,15 @@
    "pays": "CI",
    "angle": "La parole à… : portrait de métier, le superviseur terrain (sans témoignage nominatif)",
    "texte": "🧭 La parole à… le superviseur terrain\n\nOn le voit rarement dans les rapports. Pourtant, sans lui, il n'y aurait pas de données fiables.\n\n1️⃣ Il prépare : il forme et briefe les enquêteurs avant chaque vague. Le même questionnaire doit être posé de la même façon partout.\n2️⃣ Il accompagne : il se rend sur le terrain, observe, corrige les gestes et répond aux imprévus.\n3️⃣ Il contrôle et remonte : il vérifie, recoupe, et signale ce que les chiffres seuls ne disent pas.\n\nSa conviction : une donnée fiable se construit avant d'être analysée.\n\nPour aller plus loin : https://www.spirit-ci.com/publications/le-superviseur-terrain-metier-discret-dont-depend-la-fiabilite-des-enquetes-en-c-ci?utm_source=facebook",
-   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/jeudi_portrait_CI.png",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/jeudi_CI_v2.png",
    "visuel": {
     "rubrique": "LA PAROLE À UN MÉTIER",
     "mot": "rigueur",
     "phrase": "Le superviseur terrain, gardien de la rigueur.",
     "scene": "Un superviseur terrain avec un gilet et une tablette briefe trois enquêteurs avant une enquête, dans une rue animée"
    },
-   "format": "a_faire"
+   "format": "photo_v2",
+   "photo_moteur": "codex"
   },
   {
    "jour": "jeudi",
@@ -97,14 +98,15 @@
    "pays": "BJ",
    "angle": "La parole à… : portrait de métier, le superviseur terrain (sans témoignage nominatif)",
    "texte": "🧭 La parole à… le superviseur terrain\n\nOn le voit rarement dans les rapports. Pourtant, sans lui, il n'y aurait pas de données fiables.\n\n1️⃣ Il prépare : il forme et briefe les enquêteurs avant chaque vague. Le même questionnaire doit être posé de la même façon partout.\n2️⃣ Il accompagne : il se rend sur le terrain, observe, corrige les gestes et répond aux imprévus.\n3️⃣ Il contrôle et remonte : il vérifie, recoupe, et signale ce que les chiffres seuls ne disent pas.\n\nSa conviction : une donnée fiable se construit avant d'être analysée.\n\nPour aller plus loin : https://www.spirit-bj.com/publications/au-benin-le-superviseur-terrain-artisan-discret-de-la-fiabilite-des-enquetes-bj?utm_source=facebook",
-   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/jeudi_portrait_BJ.png",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/jeudi_BJ_v2.png",
    "visuel": {
     "rubrique": "LA PAROLE À UN MÉTIER",
     "mot": "rigueur",
     "phrase": "Le superviseur terrain, gardien de la rigueur.",
     "scene": "Un superviseur terrain avec un gilet et une tablette briefe trois enquêteurs avant une enquête, dans une rue animée"
    },
-   "format": "a_faire"
+   "format": "photo_v2",
+   "photo_moteur": "codex"
   },
   {
    "jour": "jeudi",
@@ -112,14 +114,15 @@
    "pays": "LI",
    "angle": "La parole à… : portrait de métier, le superviseur terrain (sans témoignage nominatif)",
    "texte": "La parole à… le superviseur terrain, gardien de la rigueur.\n\nOn le voit rarement dans les rapports. Pourtant, sans lui, il n'y aurait pas de données fiables.\n\n1. Il prépare : il forme et briefe les enquêteurs avant chaque vague. Le même questionnaire doit être posé de la même façon partout.\n2. Il accompagne : il se rend sur le terrain, observe, corrige les gestes et répond aux imprévus.\n3. Il contrôle et remonte : il vérifie, recoupe, et signale ce que les chiffres seuls ne disent pas.\n\nSa conviction : une donnée fiable se construit avant d'être analysée.\n\nPour aller plus loin :\nCôte d’Ivoire : https://www.spirit-ci.com/publications/le-superviseur-terrain-metier-discret-dont-depend-la-fiabilite-des-enquetes-en-c-ci?utm_source=linkedin\nBénin : https://www.spirit-bj.com/publications/au-benin-le-superviseur-terrain-artisan-discret-de-la-fiabilite-des-enquetes-bj?utm_source=linkedin\n\n#Études #Terrain #Métiers #CôteDIvoire #Bénin",
-   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/jeudi_portrait_LI.png",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/jeudi_LI_v2.png",
    "visuel": {
     "rubrique": "LA PAROLE À UN MÉTIER",
     "mot": "rigueur",
     "phrase": "Le superviseur terrain, gardien de la rigueur.",
     "scene": "Un superviseur terrain avec un gilet et une tablette briefe trois enquêteurs avant une enquête, dans une rue animée"
    },
-   "format": "a_faire"
+   "format": "photo_v2",
+   "photo_moteur": "codex"
   },
   {
    "jour": "vendredi",
@@ -127,7 +130,7 @@
    "pays": "CI",
    "angle": "Spécial : Noël (25 décembre, jour férié en Côte d'Ivoire et au Bénin) ; remplace « Le regard SPIRIT » ; pas de publicité du soir",
    "texte": "🎄 Joyeux Noël !\n\nQue cette fête apporte paix, joie et sérénité dans vos foyers.\nToute l'équipe SPIRIT vous adresse ses vœux les plus chaleureux.",
-   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/vendredi_noel_CI.png",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/vendredi_CI_v2.png",
    "special": "jour_ferie",
    "visuel": {
     "rubrique": "JOYEUX NOËL",
@@ -135,7 +138,8 @@
     "phrase": "Paix, joie et sérénité : joyeux Noël.",
     "scene": "Une famille réunie autour d'une table de fête joliment décorée pour Noël, ambiance chaleureuse et sobre, sourires"
    },
-   "format": "a_faire"
+   "format": "photo_v2",
+   "photo_moteur": "codex"
   },
   {
    "jour": "vendredi",
@@ -143,7 +147,7 @@
    "pays": "BJ",
    "angle": "Spécial : Noël (25 décembre, jour férié en Côte d'Ivoire et au Bénin) ; remplace « Le regard SPIRIT » ; pas de publicité du soir",
    "texte": "🎄 Joyeux Noël !\n\nQue cette fête apporte paix, joie et sérénité dans vos foyers.\nToute l'équipe SPIRIT Bénin vous adresse ses vœux les plus chaleureux.",
-   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/vendredi_noel_BJ.png",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/vendredi_BJ_v2.png",
    "special": "jour_ferie",
    "visuel": {
     "rubrique": "JOYEUX NOËL",
@@ -151,7 +155,8 @@
     "phrase": "Paix, joie et sérénité : joyeux Noël.",
     "scene": "Une famille réunie autour d'une table de fête joliment décorée pour Noël, ambiance chaleureuse et sobre, sourires"
    },
-   "format": "a_faire"
+   "format": "photo_v2",
+   "photo_moteur": "codex"
   },
   {
    "jour": "vendredi",
@@ -159,7 +164,7 @@
    "pays": "LI",
    "angle": "Spécial : Noël (25 décembre, jour férié en Côte d'Ivoire et au Bénin) ; remplace « Le regard SPIRIT » ; pas de publicité du soir",
    "texte": "Joyeux Noël.\n\nQue cette fête apporte paix, joie et sérénité dans vos foyers.\nToute l'équipe SPIRIT, à Abidjan et à Cotonou, vous adresse ses vœux les plus chaleureux.\n\n#JoyeuxNoël #CôteDIvoire #Bénin",
-   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/vendredi_noel_LI.png",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/vendredi_LI_v2.png",
    "special": "jour_ferie",
    "visuel": {
     "rubrique": "JOYEUX NOËL",
@@ -167,7 +172,8 @@
     "phrase": "Paix, joie et sérénité : joyeux Noël.",
     "scene": "Une famille réunie autour d'une table de fête joliment décorée pour Noël, ambiance chaleureuse et sobre, sourires"
    },
-   "format": "a_faire"
+   "format": "photo_v2",
+   "photo_moteur": "codex"
   },
   {
    "jour": "mercredi",
