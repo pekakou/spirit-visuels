@@ -638,11 +638,13 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Technologie\n\nCombien d'heures vos équipes passent-elles chaque mois à préparer les mêmes rapports ?\n\n⚠️ Le travail répétitif : copier des chiffres, mettre à jour des tableaux, refaire les mêmes graphiques… Ce travail mobilise des compétences précieuses et multiplie les risques d'erreur.\n✅ L'automatisation : la technologie permet aujourd'hui d'automatiser ces rapports. Les données sont collectées, calculées et mises en forme sans intervention manuelle, puis diffusées à la bonne fréquence.\n⚠️ L'erreur courante : automatiser un rapport que personne ne lit.\n\nFaites d'abord le tri entre les rapports réellement utiles et les autres, automatisez ceux qui servent à décider, et consacrez le temps gagné à l'analyse.\n\nRendez-vous samedi à 14 h 05 pour une nouvelle Minute Conseil.\nJoyeux Noël à toutes et à tous ! 🎄\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "echec",
+    "CI": "publie",
+    "BJ": "publie"
    },
-   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX"
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "erreur_LI": "401: Could not authenticate (linkedin:MakeAPICall)",
+   "publie_le": "2026-12-24 14:10 UTC"
   }
  ]
 }
