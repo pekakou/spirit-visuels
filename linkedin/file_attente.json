@@ -200,11 +200,14 @@
   "date": "2026-12-25",
   "texte": "Joyeux Noël.\n\nQue cette fête apporte paix, joie et sérénité dans vos foyers.\nToute l'équipe SPIRIT, à Abidjan et à Cotonou, vous adresse ses vœux les plus chaleureux.\n\n#JoyeuxNoël #CôteDIvoire #Bénin",
   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-21/vendredi_LI_v2.png",
-  "statut": "suspendu",
+  "statut": "publie",
   "special": "jour_ferie",
   "suspendu_le": "2026-12-24T11:05:00+00:00",
   "motif": "ancien format refusé : refait au format validé (photo réaliste) puis montré à Paul-Emile (24/12/2026)",
-  "format": "photo_v2"
+  "format": "photo_v2",
+  "id": "urn:li:share:7542187683352072192",
+  "publie_le": "2026-12-25",
+  "detail": "publié après réautorisation de la connexion LinkedIn (Make ccf663931b454ab5b6fe73ead0afb94e)"
  },
  {
   "date": "2026-12-23",
