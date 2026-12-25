@@ -1,0 +1,278 @@
+{
+ "semaine": "2026-12-28",
+ "statut": "en_attente_validation",
+ "envoye_le": "2026-12-25T15:02:31+00:00",
+ "note": "Ligne éditoriale du 27/11/2026 et règle des visuels du 24/12/2026. Matin 7 h 58 : lundi à jeudi (rubriques), vendredi 1er janvier 2027 = Nouvel An (jour férié CI et BJ, publication spéciale sobre, Facebook CI, Facebook Bénin et LinkedIn). Soir 18 h 15 : lundi 28 = film SPIRIT de 63 s (film/programme_film.json, décision du 14/12, non dupliqué ici) ; mercredi 30 = publicité Panel CX ; vendredi 1er = pas de publicité (jour férié). Aucun autre jour férié du 28 décembre au 3 janvier ; samedi 26 et dimanche 27 décembre non fériés. Visuels du matin fabriqués par le serveur (format photo_v2). Liens « Pour aller plus loin » vers les articles : ajoutés par le serveur s'il publie les articles. Aucune vidéo.",
+ "posts": [
+  {
+   "jour": "lundi",
+   "date": "2026-12-28",
+   "pays": "CI",
+   "angle": "Le chiffre qui dérange : la population augmente plus vite que les études ne sont renouvelées (CI : RGPH 2021 et ANStat 2025 ; Bénin : RGPH4 2013 et UNFPA 2025)",
+   "texte": "📊 Le chiffre qui dérange\n\n29,4 millions d'habitants au recensement de 2021.\n32,2 millions en 2025.\nEn quatre ans, la Côte d'Ivoire compte environ 2,8 millions d'habitants de plus (+ 9,6 %).\n\nSources : RGPH 2021, résultats globaux définitifs (ministère du Plan et du Développement) ; ANStat, estimation 2025 (citée par le portail economie-ivoirienne.ci du ministère de l'Économie).\n\nNotre lecture 👇\nChaque année, des centaines de milliers de nouveaux consommateurs, usagers et clients entrent sur le marché. Leurs attentes ne figurent dans aucune étude réalisée il y a quatre ou cinq ans.\n\nLa question qui dérange : vos segmentations, vos parts de marché et vos baromètres décrivent-ils le marché de 2027, ou celui d'avant ?\n\nUne nouvelle année est le bon moment pour vérifier l'âge de ses données.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/lundi_CI_v2.png",
+   "visuel": {
+    "rubrique": "LE CHIFFRE QUI DÉRANGE",
+    "phrase": "d'habitants en quatre ans. Vos études ont-elles suivi ?",
+    "mot": "+9,6 %",
+    "scene": "Une rue commerçante animée d'une grande ville d'Afrique de l'Ouest le matin, foule de jeunes adultes et de familles, étals et boutiques, lumière naturelle",
+    "source": "RGPH 2021 (ministère du Plan et du Développement) ; ANStat, estimation 2025"
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "lundi",
+   "date": "2026-12-28",
+   "pays": "BJ",
+   "angle": "Le chiffre qui dérange : la population augmente plus vite que les études ne sont renouvelées (CI : RGPH 2021 et ANStat 2025 ; Bénin : RGPH4 2013 et UNFPA 2025)",
+   "texte": "📊 Le chiffre qui dérange\n\nUn peu plus de 10 millions d'habitants au recensement de 2013.\n14,8 millions en 2025.\nLe Bénin compte près de 5 millions d'habitants de plus, soit environ + 48 %.\n\nSources : INStaD (ex-INSAE), RGPH4 2013 ; UNFPA, État de la population mondiale 2025.\n\nNotre lecture 👇\nChaque année, des centaines de milliers de nouveaux consommateurs, usagers et clients entrent sur le marché. Leurs attentes ne figurent dans aucune étude réalisée il y a cinq ou dix ans.\n\nLa question qui dérange : vos segmentations, vos parts de marché et vos baromètres décrivent-ils le marché de 2027, ou celui d'avant ?\n\nUne nouvelle année est le bon moment pour vérifier l'âge de ses données.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/lundi_BJ_v2.png",
+   "visuel": {
+    "rubrique": "LE CHIFFRE QUI DÉRANGE",
+    "phrase": "d'habitants depuis 2013. Vos études ont-elles suivi ?",
+    "mot": "+48 %",
+    "scene": "Une rue commerçante animée d'une grande ville d'Afrique de l'Ouest le matin, foule de jeunes adultes et de familles, étals et boutiques, lumière naturelle",
+    "source": "INStaD, RGPH4 2013 ; UNFPA, État de la population mondiale 2025"
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "lundi",
+   "date": "2026-12-28",
+   "pays": "LI",
+   "angle": "Le chiffre qui dérange : la population augmente plus vite que les études ne sont renouvelées (CI : RGPH 2021 et ANStat 2025 ; Bénin : RGPH4 2013 et UNFPA 2025)",
+   "texte": "Le chiffre qui dérange : votre marché a grandi plus vite que vos études.\n\nCôte d'Ivoire : 29,4 millions d'habitants au recensement de 2021, 32,2 millions en 2025, soit environ 2,8 millions de plus en quatre ans (+ 9,6 %).\nBénin : un peu plus de 10 millions au recensement de 2013, 14,8 millions en 2025, soit près de 5 millions de plus (environ + 48 %).\n\nSources : RGPH 2021, résultats globaux définitifs (ministère du Plan et du Développement de Côte d'Ivoire) ; ANStat, estimation 2025 ; INStaD, RGPH4 2013 ; UNFPA, État de la population mondiale 2025.\n\nNotre lecture : chaque année, des centaines de milliers de nouveaux consommateurs, usagers et clients entrent sur le marché. Leurs attentes ne figurent dans aucune étude réalisée il y a quelques années.\n\nLa question qui dérange : vos segmentations, vos parts de marché et vos baromètres décrivent-ils le marché de 2027, ou celui d'avant ?\n\nUne nouvelle année est le bon moment pour vérifier l'âge de ses données.\n\n#Démographie #Études #Marché #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/lundi_LI_v2.png",
+   "visuel": {
+    "rubrique": "LE CHIFFRE QUI DÉRANGE",
+    "phrase": "Votre marché a grandi plus vite que vos études.",
+    "mot": "grandi",
+    "scene": "Une rue commerçante animée d'une grande ville d'Afrique de l'Ouest le matin, foule de jeunes adultes et de familles, étals et boutiques, lumière naturelle",
+    "source": "RGPH 2021 ; ANStat 2025 ; INStaD RGPH4 2013 ; UNFPA 2025"
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mardi",
+   "date": "2026-12-29",
+   "pays": "CI",
+   "angle": "Dans les coulisses : le traitement des réponses ouvertes d'une enquête de satisfaction (lire, coder, contrôler, garder la voix du client)",
+   "texte": "🗂️ Dans les coulisses · Les réponses ouvertes\n\n« Avez-vous autre chose à ajouter ? » La dernière question d'un questionnaire est souvent la plus riche. Encore faut-il savoir la lire.\n\nVoici comment nous traitons les réponses ouvertes d'une enquête de satisfaction :\n1️⃣ Tout lire d'abord : avant de classer, nous lisons un large échantillon de réponses pour laisser apparaître les thèmes, sans grille imposée.\n2️⃣ Construire un plan de codes : chaque thème reçoit une définition et des exemples, pour que deux codeurs classent la même phrase de la même façon.\n3️⃣ Contrôler : une partie des réponses est codée deux fois ; les écarts sont discutés et le plan est ajusté.\n4️⃣ Garder la voix du client : quelques verbatims fidèles accompagnent chaque chiffre du rapport.\n\nCe que nous en retenons : un pourcentage dit combien de clients sont concernés. Le verbatim dit pourquoi.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/mardi_CI_v2.png",
+   "visuel": {
+    "rubrique": "DANS LES COULISSES",
+    "phrase": "Derrière chaque verbatim, une méthode pour bien l'entendre.",
+    "mot": "verbatim",
+    "scene": "Deux analystes africains, une femme et un homme, relisent des réponses de clients imprimées et classent des notes adhésives sur un mur, dans un bureau lumineux",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mardi",
+   "date": "2026-12-29",
+   "pays": "BJ",
+   "angle": "Dans les coulisses : le traitement des réponses ouvertes d'une enquête de satisfaction (lire, coder, contrôler, garder la voix du client)",
+   "texte": "🗂️ Dans les coulisses · Les réponses ouvertes\n\n« Avez-vous autre chose à ajouter ? » La dernière question d'un questionnaire est souvent la plus riche. Encore faut-il savoir la lire.\n\nVoici comment nous traitons les réponses ouvertes d'une enquête de satisfaction :\n1️⃣ Tout lire d'abord : avant de classer, nous lisons un large échantillon de réponses pour laisser apparaître les thèmes, sans grille imposée.\n2️⃣ Construire un plan de codes : chaque thème reçoit une définition et des exemples, pour que deux codeurs classent la même phrase de la même façon.\n3️⃣ Contrôler : une partie des réponses est codée deux fois ; les écarts sont discutés et le plan est ajusté.\n4️⃣ Garder la voix du client : quelques verbatims fidèles accompagnent chaque chiffre du rapport.\n\nCe que nous en retenons : un pourcentage dit combien de clients sont concernés. Le verbatim dit pourquoi.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/mardi_BJ_v2.png",
+   "visuel": {
+    "rubrique": "DANS LES COULISSES",
+    "phrase": "Derrière chaque verbatim, une méthode pour bien l'entendre.",
+    "mot": "verbatim",
+    "scene": "Deux analystes africains, une femme et un homme, relisent des réponses de clients imprimées et classent des notes adhésives sur un mur, dans un bureau lumineux",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mardi",
+   "date": "2026-12-29",
+   "pays": "LI",
+   "angle": "Dans les coulisses : le traitement des réponses ouvertes d'une enquête de satisfaction (lire, coder, contrôler, garder la voix du client)",
+   "texte": "Dans les coulisses : derrière chaque verbatim, une méthode.\n\n« Avez-vous autre chose à ajouter ? » La dernière question d'un questionnaire est souvent la plus riche. Encore faut-il savoir la lire.\n\nVoici comment nous traitons les réponses ouvertes d'une enquête de satisfaction :\n1. Tout lire d'abord : avant de classer, nous lisons un large échantillon de réponses pour laisser apparaître les thèmes, sans grille imposée.\n2. Construire un plan de codes : chaque thème reçoit une définition et des exemples, pour que deux codeurs classent la même phrase de la même façon.\n3. Contrôler : une partie des réponses est codée deux fois ; les écarts sont discutés et le plan est ajusté.\n4. Garder la voix du client : quelques verbatims fidèles accompagnent chaque chiffre du rapport.\n\nCe que nous en retenons : un pourcentage dit combien de clients sont concernés. Le verbatim dit pourquoi.\n\n#Études #ExpérienceClient #Verbatim #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/mardi_LI_v2.png",
+   "visuel": {
+    "rubrique": "DANS LES COULISSES",
+    "phrase": "Derrière chaque verbatim, une méthode pour bien l'entendre.",
+    "mot": "verbatim",
+    "scene": "Deux analystes africains, une femme et un homme, relisent des réponses de clients imprimées et classent des notes adhésives sur un mur, dans un bureau lumineux",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2026-12-30",
+   "pays": "CI",
+   "angle": "Cas pratique (secteur pharmacie) : des clients qui repartent sans solution quand le produit manque",
+   "texte": "💊 Cas pratique · Pharmacie\n\nLe problème : dans un réseau de pharmacies, les ventes reculent dans certaines officines. Les clients viennent, mais une partie repart sans ce qu'elle était venue chercher.\n\nComment le traiter :\n1️⃣ Mesurer ce qu'on ne voit pas : noter, pendant quelques semaines, chaque demande non servie (produit, heure, officine).\n2️⃣ Observer le comptoir : des visites mystères montrent ce qui se passe quand le produit manque. Propose-t-on une solution : un équivalent conseillé par le pharmacien, une commande, un rappel ?\n3️⃣ Écouter ceux qui sont repartis : une courte enquête dit s'ils reviendront, ou s'ils iront ailleurs.\n4️⃣ Préparer l'équipe : une conduite à tenir pour chaque situation de rupture, et un suivi des demandes en attente.\n\nÀ retenir : une rupture est un problème de stock. Un client qui repart sans solution est un problème d'expérience.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/mercredi_CI_v2.png",
+   "visuel": {
+    "rubrique": "CAS PRATIQUE · PHARMACIE",
+    "phrase": "Quand le produit manque, c'est le client qui part.",
+    "mot": "client",
+    "scene": "Une pharmacienne africaine en blouse blanche conseille une cliente au comptoir d'une officine, rayonnages de boîtes en arrière-plan, lumière naturelle",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2026-12-30",
+   "pays": "BJ",
+   "angle": "Cas pratique (secteur pharmacie) : des clients qui repartent sans solution quand le produit manque",
+   "texte": "💊 Cas pratique · Pharmacie\n\nLe problème : dans un réseau de pharmacies, les ventes reculent dans certaines officines. Les clients viennent, mais une partie repart sans ce qu'elle était venue chercher.\n\nComment le traiter :\n1️⃣ Mesurer ce qu'on ne voit pas : noter, pendant quelques semaines, chaque demande non servie (produit, heure, officine).\n2️⃣ Observer le comptoir : des visites mystères montrent ce qui se passe quand le produit manque. Propose-t-on une solution : un équivalent conseillé par le pharmacien, une commande, un rappel ?\n3️⃣ Écouter ceux qui sont repartis : une courte enquête dit s'ils reviendront, ou s'ils iront ailleurs.\n4️⃣ Préparer l'équipe : une conduite à tenir pour chaque situation de rupture, et un suivi des demandes en attente.\n\nÀ retenir : une rupture est un problème de stock. Un client qui repart sans solution est un problème d'expérience.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/mercredi_BJ_v2.png",
+   "visuel": {
+    "rubrique": "CAS PRATIQUE · PHARMACIE",
+    "phrase": "Quand le produit manque, c'est le client qui part.",
+    "mot": "client",
+    "scene": "Une pharmacienne africaine en blouse blanche conseille une cliente au comptoir d'une officine, rayonnages de boîtes en arrière-plan, lumière naturelle",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2026-12-30",
+   "pays": "LI",
+   "angle": "Cas pratique (secteur pharmacie) : des clients qui repartent sans solution quand le produit manque",
+   "texte": "Cas pratique · Pharmacie : quand le produit manque, c'est le client qui part.\n\nLe problème : dans un réseau de pharmacies, les ventes reculent dans certaines officines. Les clients viennent, mais une partie repart sans ce qu'elle était venue chercher.\n\nComment le traiter :\n1. Mesurer ce qu'on ne voit pas : noter, pendant quelques semaines, chaque demande non servie (produit, heure, officine).\n2. Observer le comptoir : des visites mystères montrent ce qui se passe quand le produit manque. Propose-t-on une solution : un équivalent conseillé par le pharmacien, une commande, un rappel ?\n3. Écouter ceux qui sont repartis : une courte enquête dit s'ils reviendront, ou s'ils iront ailleurs.\n4. Préparer l'équipe : une conduite à tenir pour chaque situation de rupture, et un suivi des demandes en attente.\n\nÀ retenir : une rupture est un problème de stock. Un client qui repart sans solution est un problème d'expérience.\n\n#Pharmacie #ExpérienceClient #ClientMystère #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/mercredi_LI_v2.png",
+   "visuel": {
+    "rubrique": "CAS PRATIQUE · PHARMACIE",
+    "phrase": "Quand le produit manque, c'est le client qui part.",
+    "mot": "client",
+    "scene": "Une pharmacienne africaine en blouse blanche conseille une cliente au comptoir d'une officine, rayonnages de boîtes en arrière-plan, lumière naturelle",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "jeudi",
+   "date": "2026-12-31",
+   "pays": "CI",
+   "angle": "La parole à… : portrait de métier, le chef de projet études (sans témoignage nominatif)",
+   "texte": "🧭 La parole à… le chef de projet\n\nEntre la question d'un client et le rapport final, il y a de nombreuses personnes et des centaines de détails. Le chef de projet tient le fil.\n\n1️⃣ Il cadre : objectifs, cibles, calendrier et livrables sont écrits et validés avant le premier jour de terrain.\n2️⃣ Il coordonne : chargés d'études, superviseurs, enquêteurs, analystes ; chacun sait ce qu'il doit livrer, et quand.\n3️⃣ Il alerte tôt : un retard, un quota difficile à atteindre, une question mal comprise. Mieux vaut le dire au client le jour même qu'à la livraison.\n\nSa conviction : un projet bien tenu, c'est un client qui n'a jamais de mauvaise surprise.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/jeudi_CI_v2.png",
+   "visuel": {
+    "rubrique": "LA PAROLE À UN MÉTIER",
+    "phrase": "Le chef de projet, celui qui tient le fil du début à la fin.",
+    "mot": "fil",
+    "scene": "Une cheffe de projet africaine anime une courte réunion debout devant un planning mural avec trois collègues, dans un bureau moderne et lumineux",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "jeudi",
+   "date": "2026-12-31",
+   "pays": "BJ",
+   "angle": "La parole à… : portrait de métier, le chef de projet études (sans témoignage nominatif)",
+   "texte": "🧭 La parole à… le chef de projet\n\nEntre la question d'un client et le rapport final, il y a de nombreuses personnes et des centaines de détails. Le chef de projet tient le fil.\n\n1️⃣ Il cadre : objectifs, cibles, calendrier et livrables sont écrits et validés avant le premier jour de terrain.\n2️⃣ Il coordonne : chargés d'études, superviseurs, enquêteurs, analystes ; chacun sait ce qu'il doit livrer, et quand.\n3️⃣ Il alerte tôt : un retard, un quota difficile à atteindre, une question mal comprise. Mieux vaut le dire au client le jour même qu'à la livraison.\n\nSa conviction : un projet bien tenu, c'est un client qui n'a jamais de mauvaise surprise.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/jeudi_BJ_v2.png",
+   "visuel": {
+    "rubrique": "LA PAROLE À UN MÉTIER",
+    "phrase": "Le chef de projet, celui qui tient le fil du début à la fin.",
+    "mot": "fil",
+    "scene": "Une cheffe de projet africaine anime une courte réunion debout devant un planning mural avec trois collègues, dans un bureau moderne et lumineux",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "jeudi",
+   "date": "2026-12-31",
+   "pays": "LI",
+   "angle": "La parole à… : portrait de métier, le chef de projet études (sans témoignage nominatif)",
+   "texte": "La parole à… le chef de projet, celui qui tient le fil.\n\nEntre la question d'un client et le rapport final, il y a de nombreuses personnes et des centaines de détails. Le chef de projet tient le fil.\n\n1. Il cadre : objectifs, cibles, calendrier et livrables sont écrits et validés avant le premier jour de terrain.\n2. Il coordonne : chargés d'études, superviseurs, enquêteurs, analystes ; chacun sait ce qu'il doit livrer, et quand.\n3. Il alerte tôt : un retard, un quota difficile à atteindre, une question mal comprise. Mieux vaut le dire au client le jour même qu'à la livraison.\n\nSa conviction : un projet bien tenu, c'est un client qui n'a jamais de mauvaise surprise.\n\n#Études #GestionDeProjet #Métiers #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/jeudi_LI_v2.png",
+   "visuel": {
+    "rubrique": "LA PAROLE À UN MÉTIER",
+    "phrase": "Le chef de projet, celui qui tient le fil du début à la fin.",
+    "mot": "fil",
+    "scene": "Une cheffe de projet africaine anime une courte réunion debout devant un planning mural avec trois collègues, dans un bureau moderne et lumineux",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "vendredi",
+   "date": "2027-01-01",
+   "pays": "CI",
+   "angle": "Spécial : Nouvel An (1er janvier 2027, jour férié en Côte d'Ivoire et au Bénin) ; remplace « Le regard SPIRIT » ; pas de publicité du soir",
+   "texte": "✨ Bonne et heureuse année 2027 !\n\nQue cette nouvelle année vous apporte santé, paix et réussite, à vous et à vos proches.\nMerci pour votre confiance. Toute l'équipe SPIRIT vous adresse ses meilleurs vœux.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/vendredi_CI_v2.png",
+   "special": "jour_ferie",
+   "visuel": {
+    "rubrique": "BONNE ANNÉE",
+    "phrase": "Belle et heureuse année 2027 à toutes et à tous.",
+    "mot": "2027",
+    "scene": "Une famille africaine de trois générations réunie et souriante lors d'un repas de fête du jour de l'An, décoration sobre, lumière chaleureuse",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "vendredi",
+   "date": "2027-01-01",
+   "pays": "BJ",
+   "angle": "Spécial : Nouvel An (1er janvier 2027, jour férié en Côte d'Ivoire et au Bénin) ; remplace « Le regard SPIRIT » ; pas de publicité du soir",
+   "texte": "✨ Bonne et heureuse année 2027 !\n\nQue cette nouvelle année vous apporte santé, paix et réussite, à vous et à vos proches.\nMerci pour votre confiance. Toute l'équipe SPIRIT Bénin vous adresse ses meilleurs vœux.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/vendredi_BJ_v2.png",
+   "special": "jour_ferie",
+   "visuel": {
+    "rubrique": "BONNE ANNÉE",
+    "phrase": "Belle et heureuse année 2027 à toutes et à tous.",
+    "mot": "2027",
+    "scene": "Une famille africaine de trois générations réunie et souriante lors d'un repas de fête du jour de l'An, décoration sobre, lumière chaleureuse",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "vendredi",
+   "date": "2027-01-01",
+   "pays": "LI",
+   "angle": "Spécial : Nouvel An (1er janvier 2027, jour férié en Côte d'Ivoire et au Bénin) ; remplace « Le regard SPIRIT » ; pas de publicité du soir",
+   "texte": "Bonne et heureuse année 2027.\n\nQue cette nouvelle année vous apporte santé, paix et réussite, à vous et à vos proches.\nMerci pour votre confiance. Toute l'équipe SPIRIT, à Abidjan et à Cotonou, vous adresse ses meilleurs vœux.\n\n#BonneAnnée2027 #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/vendredi_LI_v2.png",
+   "special": "jour_ferie",
+   "visuel": {
+    "rubrique": "BONNE ANNÉE",
+    "phrase": "Belle et heureuse année 2027 à toutes et à tous.",
+    "mot": "2027",
+    "scene": "Une famille africaine de trois générations réunie et souriante lors d'un repas de fête du jour de l'An, décoration sobre, lumière chaleureuse",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2026-12-30",
+   "pays": "CI_soir",
+   "heure": "18:15",
+   "angle": "Pub Panel CX : « N'attendez plus la prochaine enquête » (écoute continue entre deux études, lecture par point de contact, alertes qualifiées et suivies)",
+   "texte": "📲 N'attendez plus la prochaine enquête.\n\nEntre deux études, vos clients continuent de vivre des expériences : une application qui bloque, une attente au guichet, un appel resté sans réponse. Avec Panel CX, vous les entendez au moment où elles se produisent.\n\n✅ Écouter en continu : vos clients signalent ce qu'ils vivent, entre deux études.\n✅ Lire par point de contact : application, point de contact physique, centre de relation clients.\n✅ Agir sur les priorités : chaque alerte est qualifiée, puis suivie jusqu'à la résolution.\n\nLes remontées rejoignent vos autres résultats d'expérience client dans SPIRITMetrics.\nUne expérience vécue. Une alerte utile. Une action suivie.\n\n▶️ Découvrez SPIRITMetrics en vidéo : https://www.spirit-ci.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=pub_soir_panelcx\n\n👉 Réservez votre démo :\n📞 +225 01 41 47 82 82\n💬 WhatsApp : https://wa.me/2250141478282",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/mercredi_soir_panelcx_CI.png"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2026-12-30",
+   "pays": "BJ_soir",
+   "heure": "18:15",
+   "angle": "Pub Panel CX : « N'attendez plus la prochaine enquête » (écoute continue entre deux études, lecture par point de contact, alertes qualifiées et suivies)",
+   "texte": "📲 N'attendez plus la prochaine enquête.\n\nEntre deux études, vos clients continuent de vivre des expériences : une application qui bloque, une attente au guichet, un appel resté sans réponse. Avec Panel CX, vous les entendez au moment où elles se produisent.\n\n✅ Écouter en continu : vos clients signalent ce qu'ils vivent, entre deux études.\n✅ Lire par point de contact : application, point de contact physique, centre de relation clients.\n✅ Agir sur les priorités : chaque alerte est qualifiée, puis suivie jusqu'à la résolution.\n\nLes remontées rejoignent vos autres résultats d'expérience client dans SPIRITMetrics.\nUne expérience vécue. Une alerte utile. Une action suivie.\n\n▶️ Découvrez SPIRITMetrics en vidéo : https://www.spirit-bj.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=pub_soir_panelcx\n\n👉 Réservez votre démo :\n📞 +229 01 66 66 89 90",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/mercredi_soir_panelcx_BJ.png"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2026-12-30",
+   "pays": "LI_soir",
+   "heure": "18:15",
+   "angle": "Pub Panel CX : « N'attendez plus la prochaine enquête » (écoute continue entre deux études, lecture par point de contact, alertes qualifiées et suivies)",
+   "texte": "N'attendez plus la prochaine enquête pour savoir ce que vivent vos clients.\n\nEntre deux études, vos clients continuent de vivre des expériences : une application qui bloque, une attente au guichet, un appel resté sans réponse. Avec Panel CX, vous les entendez au moment où elles se produisent.\n\n- Écouter en continu : vos clients signalent ce qu'ils vivent, entre deux études.\n- Lire par point de contact : application, point de contact physique, centre de relation clients.\n- Agir sur les priorités : chaque alerte est qualifiée, puis suivie jusqu'à la résolution.\n\nLes remontées rejoignent vos autres résultats d'expérience client dans SPIRITMetrics : un signal isolé devient un enseignement pour toute l'organisation.\n\nUne expérience vécue. Une alerte utile. Une action suivie.\n\nDécouvrez SPIRITMetrics en vidéo :\nCôte d'Ivoire : https://www.spirit-ci.com/demo?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_panelcx\nBénin : https://www.spirit-bj.com/demo?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_panelcx\n\nRéservez votre démo :\nCôte d'Ivoire : +225 01 41 47 82 82\nBénin : +229 01 66 66 89 90\nÉcrivez-nous sur WhatsApp : https://wa.me/2250141478282 (Côte d'Ivoire)\n\n#PanelCX #ExpérienceClient #ÉcouteClient #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/mercredi_soir_panelcx_LI.png"
+  }
+ ]
+}
