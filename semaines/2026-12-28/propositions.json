@@ -13,12 +13,12 @@
    "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/lundi_CI_v2.png",
    "visuel": {
     "rubrique": "LE CHIFFRE QUI DÉRANGE",
-    "phrase": "d'habitants en quatre ans. Vos études ont-elles suivi ?",
-    "mot": "+9,6 %",
+    "phrase": "2,8 millions d'habitants de plus en quatre ans.",
+    "mot": "millions",
     "scene": "Une rue commerçante animée d'une grande ville d'Afrique de l'Ouest le matin, foule de jeunes adultes et de familles, étals et boutiques, lumière naturelle",
     "source": "RGPH 2021 (ministère du Plan et du Développement) ; ANStat, estimation 2025"
    },
-   "format": "photo_v2",
+   "format": "a_faire",
    "photo_moteur": "codex"
   },
   {
@@ -30,12 +30,12 @@
    "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/lundi_BJ_v2.png",
    "visuel": {
     "rubrique": "LE CHIFFRE QUI DÉRANGE",
-    "phrase": "d'habitants depuis 2013. Vos études ont-elles suivi ?",
-    "mot": "+48 %",
+    "phrase": "Près de 5 millions d'habitants de plus depuis 2013.",
+    "mot": "millions",
     "scene": "Une rue commerçante animée d'une grande ville d'Afrique de l'Ouest le matin, foule de jeunes adultes et de familles, étals et boutiques, lumière naturelle",
     "source": "INStaD, RGPH4 2013 ; UNFPA, État de la population mondiale 2025"
    },
-   "format": "photo_v2",
+   "format": "a_faire",
    "photo_moteur": "codex"
   },
   {
