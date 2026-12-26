@@ -660,11 +660,12 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Stratégie\n\nVotre nouvelle offre est prête… mais vos clients en veulent-ils vraiment ?\n\n⚠️ Le risque : un lancement mobilise du temps, des équipes et des moyens importants. Pourtant, beaucoup d'offres sont lancées sans avoir été confrontées aux clients.\n🔍 Un test de concept présente l'idée à un échantillon de clients potentiels, avant tout investissement lourd. Il mesure l'intérêt, l'intention d'achat, le prix acceptable et les points à améliorer.\n⚠️ L'erreur courante : demander l'avis de son entourage ou de ses équipes, déjà convaincus.\n\nTestez le concept auprès de vos vrais clients cibles, comparez plusieurs variantes, et fixez à l'avance le seuil qui déclenchera la décision.\n\nRendez-vous lundi à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "publie",
+    "CI": "publie",
+    "BJ": "publie"
    },
-   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX"
+   "kit": "https://claude.ai/artifact/X3LRYVEVFyUm1gdRpLXDNX",
+   "publie_le": "2026-12-26 14:07 UTC"
   }
  ]
 }
