@@ -27,9 +27,10 @@
    "publie_le": "2026-12-21 18:20"
   },
   "2026-12-28": {
-   "LI": "a_publier",
-   "CI": "a_publier",
-   "BJ": "a_publier"
+   "LI": "publie",
+   "CI": "publie",
+   "BJ": "publie",
+   "publie_le": "2026-12-28 18:17"
   },
   "2027-01-04": {
    "LI": "a_publier",
