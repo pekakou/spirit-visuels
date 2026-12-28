@@ -1,6 +1,6 @@
 {
  "semaine": "2026-12-28",
- "statut": "en_attente_validation",
+ "statut": "programme",
  "envoye_le": "2026-12-25T15:25:57+00:00",
  "note": "Ligne éditoriale du 27/11/2026 et règle des visuels du 24/12/2026. Matin 7 h 58 : lundi à jeudi (rubriques), vendredi 1er janvier 2027 = Nouvel An (jour férié CI et BJ, publication spéciale sobre, Facebook CI, Facebook Bénin et LinkedIn). Soir 18 h 15 : lundi 28 = film SPIRIT de 63 s (film/programme_film.json, décision du 14/12, non dupliqué ici) ; mercredi 30 = publicité Panel CX ; vendredi 1er = pas de publicité (jour férié). Aucun autre jour férié du 28 décembre au 3 janvier ; samedi 26 et dimanche 27 décembre non fériés. Visuels du matin fabriqués par le serveur (format photo_v2). Liens « Pour aller plus loin » vers les articles : ajoutés par le serveur s'il publie les articles. Aucune vidéo.",
  "posts": [
@@ -289,5 +289,7 @@
    "texte": "N'attendez plus la prochaine enquête pour savoir ce que vivent vos clients.\n\nEntre deux études, vos clients continuent de vivre des expériences : une application qui bloque, une attente au guichet, un appel resté sans réponse. Avec Panel CX, vous les entendez au moment où elles se produisent.\n\n- Écouter en continu : vos clients signalent ce qu'ils vivent, entre deux études.\n- Lire par point de contact : application, point de contact physique, centre de relation clients.\n- Agir sur les priorités : chaque alerte est qualifiée, puis suivie jusqu'à la résolution.\n\nLes remontées rejoignent vos autres résultats d'expérience client dans SPIRITMetrics : un signal isolé devient un enseignement pour toute l'organisation.\n\nUne expérience vécue. Une alerte utile. Une action suivie.\n\nDécouvrez SPIRITMetrics en vidéo :\nCôte d'Ivoire : https://www.spirit-ci.com/demo?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_panelcx\nBénin : https://www.spirit-bj.com/demo?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_panelcx\n\nRéservez votre démo :\nCôte d'Ivoire : +225 01 41 47 82 82\nBénin : +229 01 66 66 89 90\nÉcrivez-nous sur WhatsApp : https://wa.me/2250141478282 (Côte d'Ivoire)\n\n#PanelCX #ExpérienceClient #ÉcouteClient #CôteDIvoire #Bénin",
    "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/mercredi_soir_panelcx_LI.png"
   }
- ]
+ ],
+ "programme_le": "2026-12-28T07:04:57+00:00",
+ "programme_par": "regle_lundi_7h"
 }
