@@ -14,7 +14,7 @@ Deux flux séparés :
 2. LE SOIR (vers 18 h, lundi, mercredi et vendredi) : publicité (SPIRITMetrics, Panel CX, Panel SPIRIT, Formation, invitation à une démo), avec « Réservez votre démo », numéro et liens.
 
 ## Rubriques du matin (une par jour, ton sérieux, expert, phrases courtes ; 4:5 ; sources officielles nommées)
-- Lundi, « Le chiffre qui dérange » : une donnée officielle (Banque mondiale, FMI, BCEAO, BAD, gouvernement, INS) sur l'économie, la consommation ou l'expérience client en Afrique de l'Ouest, avec la source nommée et la lecture de SPIRIT. Jamais de presse comme source.
+- Lundi, « Le chiffre qui interpelle » : une donnée officielle (Banque mondiale, FMI, BCEAO, BAD, gouvernement, INS) sur l'économie, la consommation ou l'expérience client en Afrique de l'Ouest, avec la source nommée et la lecture de SPIRIT. Jamais de presse comme source.
 - Mardi, « Dans les coulisses » : une étude, un terrain ou une mission SPIRIT racontée sans nommer le client (secteur seulement) : méthode, difficulté, enseignement.
 - Mercredi, « Cas pratique » : un problème de dirigeant (qualité de service, fidélisation, pilotage, formation des équipes) et la façon de le traiter ; un secteur à la fois (banque, assurance, télécom, pharmacie, distribution, énergie, santé) en tournant.
 - Jeudi, « La parole à… » : un panéliste, un enquêteur, un client mystère ou un membre de l'équipe, avec son accord écrit préalable ; à défaut d'accord, un « portrait de métier » générique. Sert aussi le recrutement du Panel (Côte d'Ivoire seulement).
