@@ -702,11 +702,12 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Études\n\nUne question parfaitement rédigée peut perdre tout son sens… une fois traduite sur le terrain.\n\n🔍 Dans nos contextes multilingues, une même question peut être comprise différemment selon la langue, la région ou le niveau d'instruction des répondants.\n⚠️ Ce qui fausse : un mot technique, une échelle abstraite ou une formulation trop longue suffit à fausser les réponses.\n⚠️ L'erreur courante : laisser chaque enquêteur traduire librement le questionnaire au moment de l'entretien.\n\nTraduisez le questionnaire, faites-le retraduire par une autre personne pour vérifier le sens, formez les enquêteurs à ces versions, et testez-les auprès de vrais répondants avant le lancement.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "publie",
+    "CI": "publie",
+    "BJ": "publie"
    },
-   "kit": "https://claude.ai/artifact/AT5jaeMQmsxcxA17E5wEoT"
+   "kit": "https://claude.ai/artifact/AT5jaeMQmsxcxA17E5wEoT",
+   "publie_le": "2026-12-29 14:07 (Abidjan)"
   }
  ]
 }
