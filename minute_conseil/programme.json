@@ -723,11 +723,12 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Formation\n\nÉcouter un exposé sur l'accueil client ne suffit pas à bien accueillir un client.\n\n🔍 Les compétences relationnelles et opérationnelles s'acquièrent surtout en pratiquant.\n✅ La mise en situation (jeux de rôle, études de cas, simulations de situations réelles) permet d'essayer, de se tromper sans risque, et de recevoir un retour immédiat.\n⚠️ L'erreur courante : remplir la session de contenus théoriques, et ne laisser que quelques minutes à la pratique.\n\nConstruisez vos formations autour de situations tirées du terrain, donnez à chacun l'occasion de pratiquer, et accompagnez chaque exercice d'un retour précis et bienveillant. On retient mieux ce que l'on a fait soi-même.\n\nRendez-vous demain à 14 h 05 pour une nouvelle Minute Conseil.\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "publie",
+    "CI": "publie",
+    "BJ": "publie"
    },
-   "kit": "https://claude.ai/artifact/AT5jaeMQmsxcxA17E5wEoT"
+   "kit": "https://claude.ai/artifact/AT5jaeMQmsxcxA17E5wEoT",
+   "publie_le": "2026-12-30 14:08 UTC"
   }
  ]
 }
