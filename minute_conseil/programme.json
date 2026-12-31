@@ -744,11 +744,12 @@
     "BJ": "⏱️ LA MINUTE CONSEIL · Technologie\n\nVos résultats sont-ils les mêmes partout ?\n\n🔍 Derrière la moyenne : une moyenne nationale cache souvent de fortes différences entre régions, villes ou quartiers. Un tableau de chiffres les rend difficiles à percevoir.\n✅ La vue cartographique : la technologie permet aujourd'hui de projeter vos données sur une carte (satisfaction, ventes, couverture, incidents). En un coup d'œil, les zones fortes et les zones fragiles apparaissent.\n⚠️ L'erreur courante : piloter l'activité à partir de moyennes globales, sans tenir compte de la dimension géographique.\n\nGéolocalisez vos données dès la collecte, intégrez une vue cartographique dans votre plateforme technologique, et fixez des priorités d'action zone par zone.\n\nRendez-vous samedi à 14 h 05 pour une nouvelle Minute Conseil.\nBonne fin d'année à toutes et à tous ! ✨\n\n👉 Parlons de vos enjeux :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com"
    },
    "statut": {
-    "LI": "a_publier",
-    "CI": "a_publier",
-    "BJ": "a_publier"
+    "LI": "publie",
+    "CI": "publie",
+    "BJ": "publie"
    },
-   "kit": "https://claude.ai/artifact/AT5jaeMQmsxcxA17E5wEoT"
+   "kit": "https://claude.ai/artifact/AT5jaeMQmsxcxA17E5wEoT",
+   "publie_le": "2026-12-31 14:07 (Abidjan, UTC+00:00)"
   }
  ]
 }
