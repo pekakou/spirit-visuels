@@ -1,0 +1,293 @@
+{
+ "semaine": "2027-01-04",
+ "statut": "en_attente_validation",
+ "envoye_le": "2027-01-01T14:58:43+00:00",
+ "note": "Ligne éditoriale du 27/11/2026 (rubrique du lundi « Le chiffre qui interpelle » depuis le 04/01/2027) et règle des visuels du 24/12/2026. Phase « Souhaiter et relancer » (5-30 janvier). Matin 7 h 58 : lundi à vendredi (rubriques) sur CI, BJ et LI ; au Bénin, jeudi 7 (veille, Vodun Days) et vendredi 8 janvier (Fête nationale des religions traditionnelles) sont fériés (loi du 30 juillet 2024, deuxième vendredi de janvier ; précisions du porte-parole du gouvernement du 5 août 2026) : publications spéciales sur la page Facebook Bénin uniquement, visuels festifs à valider. Aucun jour férié en Côte d'Ivoire du 4 au 10 janvier ; samedi 9 et dimanche 10 non fériés. Soir 18 h 15 : lundi 4 = film SPIRIT de 63 s (film/programme_film.json, non dupliqué ici) ; mercredi 6 = Panel SPIRIT Flash (CI, LI) et SPIRITMetrics directions générales (BJ) ; vendredi 8 = SPIRITMetrics personnalisable (CI, LI), pas de publicité sur la page Bénin (jour férié). Visuels du matin fabriqués par le serveur (format a_faire). Aucune vidéo.",
+ "posts": [
+  {
+   "jour": "lundi",
+   "date": "2027-01-04",
+   "pays": "CI",
+   "angle": "Le chiffre qui interpelle : une croissance soutenue attendue en 2027 (BAD, Perspectives économiques en Afrique 2026 : Côte d'Ivoire 6,4 % en moyenne sur 2026-2027 ; Bénin 7,1 % en 2027)",
+   "texte": "📊 Le chiffre qui interpelle\n\n6,4 % : c'est la croissance moyenne du PIB réel attendue en Côte d'Ivoire sur 2026 et 2027.\nL'inflation, elle, devrait rester dans la fourchette cible de 1 à 3 %.\n\nSource : Banque africaine de développement, Perspectives économiques en Afrique 2026.\n\nNotre lecture 👇\nUne économie qui grandit, ce sont de nouveaux clients, de nouvelles offres, de nouveaux points de contact. Et des clients qui comparent davantage.\nLa croissance dit que le marché s'élargit. Elle ne dit pas si vos clients sont satisfaits, ni s'ils resteront.\n\nLa question qui interpelle : en 2027, savez-vous ce que vivent vraiment vos clients, ou seulement combien ils sont ?",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/lundi_CI_v2.png",
+   "visuel": {
+    "rubrique": "LE CHIFFRE QUI INTERPELLE",
+    "phrase": "de croissance moyenne attendue en 2026 et 2027.",
+    "mot": "6,4 %",
+    "scene": "Un grand marché couvert d'une ville d'Afrique de l'Ouest le matin, une commerçante sert une cliente pendant qu'un jeune homme paie avec son téléphone, lumière naturelle, ambiance active",
+    "source": "Banque africaine de développement, Perspectives économiques en Afrique 2026"
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "lundi",
+   "date": "2027-01-04",
+   "pays": "BJ",
+   "angle": "Le chiffre qui interpelle : une croissance soutenue attendue en 2027 (BAD, Perspectives économiques en Afrique 2026 : Côte d'Ivoire 6,4 % en moyenne sur 2026-2027 ; Bénin 7,1 % en 2027)",
+   "texte": "📊 Le chiffre qui interpelle\n\n7,1 % : c'est la croissance du PIB réel attendue au Bénin en 2027, après 7,0 % en 2026.\nL'inflation devrait rester sous 2,5 % sur la période.\n\nSource : Banque africaine de développement, Perspectives économiques en Afrique 2026.\n\nNotre lecture 👇\nUne économie qui grandit, ce sont de nouveaux clients, de nouvelles offres, de nouveaux points de contact. Et des clients qui comparent davantage.\nLa croissance dit que le marché s'élargit. Elle ne dit pas si vos clients sont satisfaits, ni s'ils resteront.\n\nLa question qui interpelle : en 2027, savez-vous ce que vivent vraiment vos clients, ou seulement combien ils sont ?",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/lundi_BJ_v2.png",
+   "visuel": {
+    "rubrique": "LE CHIFFRE QUI INTERPELLE",
+    "phrase": "de croissance attendue au Bénin en 2027.",
+    "mot": "7,1 %",
+    "scene": "Un grand marché couvert d'une ville d'Afrique de l'Ouest le matin, une commerçante sert une cliente pendant qu'un jeune homme paie avec son téléphone, lumière naturelle, ambiance active",
+    "source": "Banque africaine de développement, Perspectives économiques en Afrique 2026"
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "lundi",
+   "date": "2027-01-04",
+   "pays": "LI",
+   "angle": "Le chiffre qui interpelle : une croissance soutenue attendue en 2027 (BAD, Perspectives économiques en Afrique 2026 : Côte d'Ivoire 6,4 % en moyenne sur 2026-2027 ; Bénin 7,1 % en 2027)",
+   "texte": "Le chiffre qui interpelle : nos deux marchés vont continuer de grandir vite en 2027.\n\nCôte d'Ivoire : une croissance du PIB réel attendue à 6,4 % en moyenne sur 2026 et 2027, avec une inflation dans la fourchette cible de 1 à 3 %.\nBénin : 7,0 % attendus en 2026, puis 7,1 % en 2027, avec une inflation sous 2,5 %.\n\nSource : Banque africaine de développement, Perspectives économiques en Afrique 2026 (notes pays Côte d'Ivoire et Bénin).\n\nNotre lecture : une économie qui grandit, ce sont de nouveaux clients, de nouvelles offres, de nouveaux points de contact. Et des clients qui comparent davantage.\nLa croissance dit que le marché s'élargit. Elle ne dit pas si vos clients sont satisfaits, ni s'ils resteront.\n\nLa question qui interpelle : en 2027, savez-vous ce que vivent vraiment vos clients, ou seulement combien ils sont ?\n\n#Économie #ExpérienceClient #Croissance #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/lundi_LI_v2.png",
+   "visuel": {
+    "rubrique": "LE CHIFFRE QUI INTERPELLE",
+    "phrase": "Nos deux marchés vont continuer de grandir vite en 2027.",
+    "mot": "grandir",
+    "scene": "Un grand marché couvert d'une ville d'Afrique de l'Ouest le matin, une commerçante sert une cliente pendant qu'un jeune homme paie avec son téléphone, lumière naturelle, ambiance active",
+    "source": "Banque africaine de développement, Perspectives économiques en Afrique 2026"
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mardi",
+   "date": "2027-01-05",
+   "pays": "CI",
+   "angle": "Dans les coulisses : le pré-test d'un questionnaire avant le lancement du terrain (entretiens tests, reformulation, durée, consignes)",
+   "texte": "🗂️ Dans les coulisses · Le pré-test du questionnaire\n\nUn questionnaire peut sembler parfait sur le papier. Le terrain, lui, ne pardonne pas une question ambiguë.\n\nAvant chaque lancement, nous faisons passer le questionnaire à quelques personnes qui ressemblent à la cible réelle :\n1️⃣ Écouter : nous notons chaque hésitation, chaque « vous voulez dire quoi ? ».\n2️⃣ Reformuler : un mot technique, une double question, une échelle mal comprise, et nous corrigeons.\n3️⃣ Chronométrer : au-delà d'une certaine durée, l'attention baisse et la qualité des réponses aussi.\n4️⃣ Former : les enquêteurs reçoivent les consignes issues du pré-test avant le premier vrai entretien.\n\nCe que nous en retenons : une heure de pré-test évite des semaines de données difficiles à interpréter.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/mardi_CI_v2.png",
+   "visuel": {
+    "rubrique": "DANS LES COULISSES",
+    "phrase": "Avant le terrain, chaque question passe l'épreuve du pré-test.",
+    "mot": "pré-test",
+    "scene": "Une enquêtrice africaine fait passer un questionnaire sur tablette à une femme assise dans un bureau clair, un collègue prend des notes à côté, ambiance studieuse",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mardi",
+   "date": "2027-01-05",
+   "pays": "BJ",
+   "angle": "Dans les coulisses : le pré-test d'un questionnaire avant le lancement du terrain (entretiens tests, reformulation, durée, consignes)",
+   "texte": "🗂️ Dans les coulisses · Le pré-test du questionnaire\n\nUn questionnaire peut sembler parfait sur le papier. Le terrain, lui, ne pardonne pas une question ambiguë.\n\nAvant chaque lancement, nous faisons passer le questionnaire à quelques personnes qui ressemblent à la cible réelle :\n1️⃣ Écouter : nous notons chaque hésitation, chaque « vous voulez dire quoi ? ».\n2️⃣ Reformuler : un mot technique, une double question, une échelle mal comprise, et nous corrigeons.\n3️⃣ Chronométrer : au-delà d'une certaine durée, l'attention baisse et la qualité des réponses aussi.\n4️⃣ Former : les enquêteurs reçoivent les consignes issues du pré-test avant le premier vrai entretien.\n\nCe que nous en retenons : une heure de pré-test évite des semaines de données difficiles à interpréter.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/mardi_BJ_v2.png",
+   "visuel": {
+    "rubrique": "DANS LES COULISSES",
+    "phrase": "Avant le terrain, chaque question passe l'épreuve du pré-test.",
+    "mot": "pré-test",
+    "scene": "Une enquêtrice africaine fait passer un questionnaire sur tablette à une femme assise dans un bureau clair, un collègue prend des notes à côté, ambiance studieuse",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mardi",
+   "date": "2027-01-05",
+   "pays": "LI",
+   "angle": "Dans les coulisses : le pré-test d'un questionnaire avant le lancement du terrain (entretiens tests, reformulation, durée, consignes)",
+   "texte": "Dans les coulisses · Le pré-test du questionnaire\n\nUn questionnaire peut sembler parfait sur le papier. Le terrain, lui, ne pardonne pas une question ambiguë.\n\nAvant chaque lancement, nous faisons passer le questionnaire à quelques personnes qui ressemblent à la cible réelle :\n1. Écouter : nous notons chaque hésitation, chaque « vous voulez dire quoi ? ».\n2. Reformuler : un mot technique, une double question, une échelle mal comprise, et nous corrigeons.\n3. Chronométrer : au-delà d'une certaine durée, l'attention baisse et la qualité des réponses aussi.\n4. Former : les enquêteurs reçoivent les consignes issues du pré-test avant le premier vrai entretien.\n\nCe que nous en retenons : une heure de pré-test évite des semaines de données difficiles à interpréter.\n\n#Études #Méthodologie #Questionnaire #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/mardi_LI_v2.png",
+   "visuel": {
+    "rubrique": "DANS LES COULISSES",
+    "phrase": "Avant le terrain, chaque question passe l'épreuve du pré-test.",
+    "mot": "pré-test",
+    "scene": "Une enquêtrice africaine fait passer un questionnaire sur tablette à une femme assise dans un bureau clair, un collègue prend des notes à côté, ambiance studieuse",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2027-01-06",
+   "pays": "CI",
+   "angle": "Cas pratique (secteur télécom) : une nouvelle offre lancée, mais mal expliquée au point de contact physique",
+   "texte": "🧩 Cas pratique · Télécom\n\nLe problème : un opérateur lance une nouvelle offre. La communication est prête, les affiches sont en place. Pourtant, en boutique, les clients repartent sans avoir compris ce qu'elle leur apporte.\n\nCe que nous recommandons :\n1️⃣ Vérifier sur le terrain : quelques visites mystères centrées sur la nouvelle offre montrent vite comment elle est réellement présentée.\n2️⃣ Identifier l'écart : argument oublié, conditions mal connues, conseiller qui n'ose pas en parler.\n3️⃣ Former court et ciblé : un module bref, concret, sur les questions que posent vraiment les clients.\n4️⃣ Mesurer à nouveau : une seconde vague permet de voir si le discours a changé au comptoir.\n\nCe qu'il faut retenir : une offre n'est vraiment lancée que lorsque les équipes savent l'expliquer.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/mercredi_CI_v2.png",
+   "visuel": {
+    "rubrique": "CAS PRATIQUE · TÉLÉCOM",
+    "phrase": "Une offre n'est lancée que lorsque les équipes savent l'expliquer.",
+    "mot": "expliquer",
+    "scene": "Dans une boutique d'opérateur téléphonique moderne en Afrique de l'Ouest, une conseillère explique une offre sur un smartphone à un client attentif, comptoir lumineux",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2027-01-06",
+   "pays": "BJ",
+   "angle": "Cas pratique (secteur télécom) : une nouvelle offre lancée, mais mal expliquée au point de contact physique",
+   "texte": "🧩 Cas pratique · Télécom\n\nLe problème : un opérateur lance une nouvelle offre. La communication est prête, les affiches sont en place. Pourtant, en boutique, les clients repartent sans avoir compris ce qu'elle leur apporte.\n\nCe que nous recommandons :\n1️⃣ Vérifier sur le terrain : quelques visites mystères centrées sur la nouvelle offre montrent vite comment elle est réellement présentée.\n2️⃣ Identifier l'écart : argument oublié, conditions mal connues, conseiller qui n'ose pas en parler.\n3️⃣ Former court et ciblé : un module bref, concret, sur les questions que posent vraiment les clients.\n4️⃣ Mesurer à nouveau : une seconde vague permet de voir si le discours a changé au comptoir.\n\nCe qu'il faut retenir : une offre n'est vraiment lancée que lorsque les équipes savent l'expliquer.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/mercredi_BJ_v2.png",
+   "visuel": {
+    "rubrique": "CAS PRATIQUE · TÉLÉCOM",
+    "phrase": "Une offre n'est lancée que lorsque les équipes savent l'expliquer.",
+    "mot": "expliquer",
+    "scene": "Dans une boutique d'opérateur téléphonique moderne en Afrique de l'Ouest, une conseillère explique une offre sur un smartphone à un client attentif, comptoir lumineux",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2027-01-06",
+   "pays": "LI",
+   "angle": "Cas pratique (secteur télécom) : une nouvelle offre lancée, mais mal expliquée au point de contact physique",
+   "texte": "Cas pratique · Télécom\n\nLe problème : un opérateur lance une nouvelle offre. La communication est prête, les affiches sont en place. Pourtant, en boutique, les clients repartent sans avoir compris ce qu'elle leur apporte.\n\nCe que nous recommandons :\n1. Vérifier sur le terrain : quelques visites mystères centrées sur la nouvelle offre montrent vite comment elle est réellement présentée.\n2. Identifier l'écart : argument oublié, conditions mal connues, conseiller qui n'ose pas en parler.\n3. Former court et ciblé : un module bref, concret, sur les questions que posent vraiment les clients.\n4. Mesurer à nouveau : une seconde vague permet de voir si le discours a changé au comptoir.\n\nCe qu'il faut retenir : une offre n'est vraiment lancée que lorsque les équipes savent l'expliquer.\n\n#Télécoms #ClientMystère #Formation #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/mercredi_LI_v2.png",
+   "visuel": {
+    "rubrique": "CAS PRATIQUE · TÉLÉCOM",
+    "phrase": "Une offre n'est lancée que lorsque les équipes savent l'expliquer.",
+    "mot": "expliquer",
+    "scene": "Dans une boutique d'opérateur téléphonique moderne en Afrique de l'Ouest, une conseillère explique une offre sur un smartphone à un client attentif, comptoir lumineux",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "jeudi",
+   "date": "2027-01-07",
+   "pays": "CI",
+   "angle": "La parole à… : portrait de métier, le formateur (sans témoignage nominatif)",
+   "texte": "🎙️ La parole à… le formateur, celui qui transforme un constat en nouveaux réflexes.\n\nUne évaluation montre ce qui ne va pas. Le formateur, lui, fait en sorte que cela change dans les gestes du quotidien.\n\n1️⃣ Il part du terrain : les résultats d'évaluation et les situations réelles des équipes, pas un programme tout fait.\n2️⃣ Il fait pratiquer : mises en situation, cas concrets, échanges entre pairs.\n3️⃣ Il vérifie les acquis : quelques semaines plus tard, on regarde ce qui a changé dans les pratiques.\n\nSa conviction : une formation réussie ne se juge pas à la fin de la séance, mais sur le terrain, un mois plus tard.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/jeudi_CI_v2.png",
+   "visuel": {
+    "rubrique": "LA PAROLE À UN MÉTIER",
+    "phrase": "Le formateur, celui qui transforme un constat en nouveaux réflexes.",
+    "mot": "réflexes",
+    "scene": "Un formateur africain anime un atelier avec un petit groupe de conseillers en chemise, mise en situation autour d'une table, salle de formation lumineuse",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "jeudi",
+   "date": "2027-01-07",
+   "pays": "LI",
+   "angle": "La parole à… : portrait de métier, le formateur (sans témoignage nominatif)",
+   "texte": "La parole à… le formateur, celui qui transforme un constat en nouveaux réflexes.\n\nUne évaluation montre ce qui ne va pas. Le formateur, lui, fait en sorte que cela change dans les gestes du quotidien.\n\n1. Il part du terrain : les résultats d'évaluation et les situations réelles des équipes, pas un programme tout fait.\n2. Il fait pratiquer : mises en situation, cas concrets, échanges entre pairs.\n3. Il vérifie les acquis : quelques semaines plus tard, on regarde ce qui a changé dans les pratiques.\n\nSa conviction : une formation réussie ne se juge pas à la fin de la séance, mais sur le terrain, un mois plus tard.\n\n#Formation #Compétences #Métiers #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/jeudi_LI_v2.png",
+   "visuel": {
+    "rubrique": "LA PAROLE À UN MÉTIER",
+    "phrase": "Le formateur, celui qui transforme un constat en nouveaux réflexes.",
+    "mot": "réflexes",
+    "scene": "Un formateur africain anime un atelier avec un petit groupe de conseillers en chemise, mise en situation autour d'une table, salle de formation lumineuse",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "vendredi",
+   "date": "2027-01-08",
+   "pays": "CI",
+   "angle": "Le regard SPIRIT (Technologie) : « Moins d'indicateurs, plus de décisions » pour 2027",
+   "texte": "💡 Le regard SPIRIT · Moins d'indicateurs, plus de décisions.\n\nEn début d'année, la tentation est forte d'ajouter des indicateurs au tableau de bord. Chaque direction veut le sien. Résultat : des pages de chiffres, et peu de décisions.\n\nNotre conviction : un bon tableau de bord répond d'abord à trois questions.\n1️⃣ Qu'est-ce qui a changé ?\n2️⃣ Où faut-il agir en priorité ?\n3️⃣ Qui fait quoi, et pour quand ?\n\nUn indicateur qui ne déclenche jamais d'action n'est pas un outil de pilotage. C'est un décor.\n\nPour 2027, nous proposons un exercice simple : pour chaque indicateur suivi, nommer la décision qu'il doit éclairer. Ceux qui n'en éclairent aucune peuvent sortir du tableau.",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/vendredi_CI_v2.png",
+   "visuel": {
+    "rubrique": "LE REGARD SPIRIT",
+    "phrase": "Moins d'indicateurs, plus de décisions.",
+    "mot": "décisions",
+    "scene": "Une dirigeante africaine et deux collègues échangent debout devant un grand écran affichant un tableau de bord simple, dans une salle de réunion moderne et lumineuse",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "vendredi",
+   "date": "2027-01-08",
+   "pays": "LI",
+   "angle": "Le regard SPIRIT (Technologie) : « Moins d'indicateurs, plus de décisions » pour 2027",
+   "texte": "Le regard SPIRIT · Moins d'indicateurs, plus de décisions.\n\nEn début d'année, la tentation est forte d'ajouter des indicateurs au tableau de bord. Chaque direction veut le sien. Résultat : des pages de chiffres, et peu de décisions.\n\nNotre conviction : un bon tableau de bord répond d'abord à trois questions.\n1. Qu'est-ce qui a changé ?\n2. Où faut-il agir en priorité ?\n3. Qui fait quoi, et pour quand ?\n\nUn indicateur qui ne déclenche jamais d'action n'est pas un outil de pilotage. C'est un décor.\n\nPour 2027, nous proposons un exercice simple : pour chaque indicateur suivi, nommer la décision qu'il doit éclairer. Ceux qui n'en éclairent aucune peuvent sortir du tableau.\n\n#Pilotage #Performance #TableauDeBord #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/vendredi_LI_v2.png",
+   "visuel": {
+    "rubrique": "LE REGARD SPIRIT",
+    "phrase": "Moins d'indicateurs, plus de décisions.",
+    "mot": "décisions",
+    "scene": "Une dirigeante africaine et deux collègues échangent debout devant un grand écran affichant un tableau de bord simple, dans une salle de réunion moderne et lumineuse",
+    "source": ""
+   },
+   "format": "a_faire"
+  },
+  {
+   "jour": "jeudi",
+   "date": "2027-01-07",
+   "pays": "BJ",
+   "angle": "Spécial : Vodun Days (jeudi 7 janvier 2027, jour férié, chômé et payé au Bénin, veille de la Fête nationale des religions traditionnelles) ; remplace « La parole à… » sur la page Bénin ; pas de publicité",
+   "texte": "✨ Belles Vodun Days à toutes et à tous !\n\nEn ces jours où le Bénin célèbre ses religions traditionnelles et son patrimoine culturel, toute l'équipe SPIRIT Bénin vous souhaite de belles célébrations, dans la paix et le partage.\n\nSPIRIT Bénin · www.spirit-bj.com",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/jeudi_vodundays_BJ.png",
+   "special": "jour_ferie",
+   "visuel": {
+    "type": "fete",
+    "titre": "Belles Vodun Days",
+    "date": "7 janvier 2027"
+   },
+   "format": "photo_v2",
+   "photo_moteur": "html_kassi"
+  },
+  {
+   "jour": "vendredi",
+   "date": "2027-01-08",
+   "pays": "BJ",
+   "angle": "Spécial : Fête nationale des religions traditionnelles (vendredi 8 janvier 2027, jour férié au Bénin) ; remplace « Le regard SPIRIT » sur la page Bénin ; pas de publicité du soir au Bénin",
+   "texte": "🌿 Bonne fête des religions traditionnelles !\n\nEn ce 8 janvier, journée de la Fête nationale des religions traditionnelles, toute l'équipe SPIRIT Bénin adresse ses vœux de paix et de sérénité à chacune et à chacun.\n\nSPIRIT Bénin · www.spirit-bj.com",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/vendredi_religions_traditionnelles_BJ.png",
+   "special": "jour_ferie",
+   "visuel": {
+    "type": "fete",
+    "titre": "Bonne fête des religions traditionnelles",
+    "date": "8 janvier 2027"
+   },
+   "format": "photo_v2",
+   "photo_moteur": "html_kassi"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2027-01-06",
+   "pays": "CI_soir",
+   "heure": "18:15",
+   "angle": "Pub Panel SPIRIT (Côte d'Ivoire) : le sondage Flash, « Une question précise. Des réponses rapides. » (cadrer, interroger, décider)",
+   "texte": "❓ Une question précise. Des réponses rapides.\n\nUne nouvelle offre à lancer, un service à ajuster, un message à choisir ? Parfois, une seule question suffit pour trancher… à condition de la poser aux bonnes personnes.\n\nAvec le sondage Flash de Panel SPIRIT, la communauté de consommateurs de SPIRIT en Côte d'Ivoire :\n1️⃣ Nous cadrons avec vous la question et la cible.\n2️⃣ Le questionnaire part vers les membres du panel.\n3️⃣ Vous recevez des résultats lisibles, prêts pour votre comité.\n\nDes opinions partagées. Des décisions éclairées.\n\n👉 Parlons de votre étude :\n📞 +225 01 41 47 82 82\n💬 WhatsApp : https://wa.me/2250141478282\n🌐 https://panel.spirit-ci.com/?utm_source=facebook&utm_medium=social&utm_campaign=pub_soir_panelspirit_flash",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/mercredi_soir_panelspirit_CI.png"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2027-01-06",
+   "pays": "LI_soir",
+   "heure": "18:15",
+   "angle": "Pub Panel SPIRIT (Côte d'Ivoire) : le sondage Flash, « Une question précise. Des réponses rapides. » (cadrer, interroger, décider)",
+   "texte": "Une question précise. Des réponses rapides.\n\nUne nouvelle offre à lancer, un service à ajuster, un message à choisir : parfois, une seule question suffit pour trancher, à condition de la poser aux bonnes personnes.\n\nAvec le sondage Flash de Panel SPIRIT, notre communauté de consommateurs en Côte d'Ivoire :\n1. Nous cadrons avec vous la question et la cible.\n2. Le questionnaire part vers les membres du panel.\n3. Vous recevez des résultats lisibles, prêts pour votre comité de direction.\n\nDes opinions partagées. Des décisions éclairées.\n\nDécouvrez Panel SPIRIT : https://panel.spirit-ci.com/?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_panelspirit_flash\n\nParlons de votre étude :\nCôte d'Ivoire : +225 01 41 47 82 82\nÉcrivez-nous sur WhatsApp : https://wa.me/2250141478282 (Côte d'Ivoire)\n\n#PanelSPIRIT #Études #Sondage #Consommateurs #CôteDIvoire",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/mercredi_soir_panelspirit_LI.png"
+  },
+  {
+   "jour": "mercredi",
+   "date": "2027-01-06",
+   "pays": "BJ_soir",
+   "heure": "18:15",
+   "angle": "Pub SPIRITMetrics (Bénin) : directions générales et marketing, « Toute votre performance, une seule lecture » (vision consolidée, lecture par territoire, pilotage suivi)",
+   "texte": "📊 Toute votre performance, une seule lecture.\n\nDirections générales, directions marketing : vous n'avez pas besoin de plus de rapports. Vous avez besoin d'une vision d'ensemble, claire, pour décider.\n\nAvec SPIRITMetrics :\n✅ Vision consolidée : satisfaction, client mystère et plans d'action réunis dans un même tableau de bord.\n✅ Lecture par territoire : cartographie et fiches par point de contact pour voir où agir en priorité.\n✅ Pilotage suivi : les plans d'action avancent sous vos yeux, jusqu'au terrain.\n\nComprendre. Décider. Progresser.\n\n▶️ Découvrez SPIRITMetrics en vidéo : https://www.spirit-bj.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=pub_soir_spiritmetrics_dg\n\n👉 Réservez votre démo :\n📞 +229 01 66 66 89 90\n🌐 www.spirit-bj.com\n\nUne solution SPIRIT Bénin · Trusted Insights",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/mercredi_soir_spiritmetrics_BJ.png"
+  },
+  {
+   "jour": "vendredi",
+   "date": "2027-01-08",
+   "pays": "CI_soir",
+   "heure": "18:15",
+   "angle": "Pub SPIRITMetrics : « Votre plateforme, à votre image » (100 % personnalisable : indicateurs, couleurs, parcours)",
+   "texte": "🎨 Votre plateforme, à votre image.\n\nChaque organisation a ses priorités, son vocabulaire et ses équipes. Votre plateforme de pilotage doit s'y adapter, pas l'inverse.\n\nSPIRITMetrics est 100 % personnalisable :\n✅ Vos indicateurs : vous choisissez ce que vous suivez et comment vous le lisez.\n✅ Vos couleurs : une plateforme aux couleurs de votre marque, en mode clair ou sombre.\n✅ Vos parcours : chaque équipe voit ce qui la concerne, de la direction au point de contact.\n\nComprendre. Décider. Progresser.\n\n▶️ Découvrez SPIRITMetrics en vidéo : https://www.spirit-ci.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=pub_soir_spiritmetrics_perso\n\n👉 Réservez votre démo :\n📞 +225 01 41 47 82 82\n💬 WhatsApp : https://wa.me/2250141478282\n\nUne solution SPIRIT · Trusted Insights",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/vendredi_soir_spiritmetrics_CI.png"
+  },
+  {
+   "jour": "vendredi",
+   "date": "2027-01-08",
+   "pays": "LI_soir",
+   "heure": "18:15",
+   "angle": "Pub SPIRITMetrics : « Votre plateforme, à votre image » (100 % personnalisable : indicateurs, couleurs, parcours)",
+   "texte": "Votre plateforme de pilotage, à votre image.\n\nChaque organisation a ses priorités, son vocabulaire et ses équipes. Une plateforme de pilotage doit s'y adapter, pas l'inverse.\n\nSPIRITMetrics est 100 % personnalisable :\n- Vos indicateurs : vous choisissez ce que vous suivez et comment vous le lisez.\n- Vos couleurs : une plateforme aux couleurs de votre marque, en mode clair ou sombre.\n- Vos parcours : chaque équipe voit ce qui la concerne, de la direction générale au point de contact.\n\nComprendre. Décider. Progresser.\n\nDécouvrez SPIRITMetrics en vidéo :\nCôte d'Ivoire : https://www.spirit-ci.com/demo?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_spiritmetrics_perso\nBénin : https://www.spirit-bj.com/demo?utm_source=linkedin&utm_medium=social&utm_campaign=pub_soir_spiritmetrics_perso\n\nRéservez votre démo :\nCôte d'Ivoire : +225 01 41 47 82 82\nBénin : +229 01 66 66 89 90\nÉcrivez-nous sur WhatsApp : https://wa.me/2250141478282 (Côte d'Ivoire)\n\n#SPIRITMetrics #Pilotage #Performance #CôteDIvoire #Bénin",
+   "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2027-01-04/vendredi_soir_spiritmetrics_LI.png"
+  }
+ ]
+}
