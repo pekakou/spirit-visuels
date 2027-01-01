@@ -203,11 +203,11 @@
   {
     "date": "2027-01-01",
     "texte": "Bonne et heureuse année 2027.\n\nQue cette nouvelle année vous apporte santé, paix et réussite, à vous et à vos proches.\nMerci pour votre confiance. Toute l'équipe SPIRIT, à Abidjan et à Cotonou, vous adresse ses meilleurs vœux.\n\n#BonneAnnée2027 #CôteDIvoire #Bénin",
-    "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/vendredi_LI_v2.png",
+    "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/nouvel_an_LI.png",
     "special": "jour_ferie",
-    "statut": "suspendu_attente_validation",
-    "format": "photo_v2",
-    "note": "Garde-fou 31/12 21 h 55 : visuel du Nouvel An non validé par Paul-Emile, ne pas publier"
+    "statut": "a_publier",
+    "format": "fete_nouvel_an",
+    "note": "Visuel feux d'artifice validé par Paul-Emile le 01/01 (piste 1) ; publié à la main le 01/01 vers 11 h 40"
   },
   {
     "date": "2026-12-30",
