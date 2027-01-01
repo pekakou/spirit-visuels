@@ -205,9 +205,10 @@
     "texte": "Bonne et heureuse année 2027.\n\nQue cette nouvelle année vous apporte santé, paix et réussite, à vous et à vos proches.\nMerci pour votre confiance. Toute l'équipe SPIRIT, à Abidjan et à Cotonou, vous adresse ses meilleurs vœux.\n\n#BonneAnnée2027 #CôteDIvoire #Bénin",
     "image_url": "https://raw.githubusercontent.com/pekakou/spirit-visuels/main/semaines/2026-12-28/nouvel_an_LI.png",
     "special": "jour_ferie",
-    "statut": "a_publier",
+    "statut": "publie",
     "format": "fete_nouvel_an",
-    "note": "Visuel feux d'artifice validé par Paul-Emile le 01/01 (piste 1) ; publié à la main le 01/01 vers 11 h 40"
+    "note": "Visuel feux d'artifice validé par Paul-Emile le 01/01 (piste 1) ; publié à la main le 01/01 vers 11 h 40",
+    "publie_le": "2027-01-01T11:35:22Z"
   },
   {
     "date": "2026-12-30",
